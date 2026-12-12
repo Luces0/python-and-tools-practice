@@ -1,4 +1,4 @@
-from greeting_cli.greetings import greeting
+from greetings import greeting
 
 def test_greetings():
     result = greeting("Alex")
