@@ -1,8 +1,11 @@
-import csv
-
+import csv, argparse
 from utils import analyze_column
 
-with open(r"C:\Projects\Assets\employee_dataset.csv", encoding="utf-8", newline="") as f:
+parser = argparse.ArgumentParser(description="CSV statistics")
+parser.add_argument("file", help="Path to CSV file")
+args = parser.parse_args()
+
+with open(args.file, encoding="utf-8", newline="") as f:
     reader = csv.DictReader(f)
 
     column_names = reader.fieldnames
