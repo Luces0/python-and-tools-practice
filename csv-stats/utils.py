@@ -28,3 +28,13 @@ def is_bool(data):
         if value not in ('True','False'):
             return False
     return True
+
+def get_column_type(data):
+    if is_bool(data):
+        return 'bool'
+    elif is_int(data):
+        return 'int'
+    elif is_float(data):
+        return 'float'
+    else:
+        return 'str'

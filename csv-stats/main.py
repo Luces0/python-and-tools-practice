@@ -1,6 +1,5 @@
 import csv
-from utils import is_float, is_int
-
+from utils import get_column_type
 
 with open(r"C:\Projects\Assets\employee_dataset.csv", encoding="utf-8", newline="") as f:
     reader = csv.DictReader(f)
@@ -11,5 +10,3 @@ with open(r"C:\Projects\Assets\employee_dataset.csv", encoding="utf-8", newline=
     for row in reader:
         for column in column_names:
             data[column].append(row[column])
-
-    #print(data)
