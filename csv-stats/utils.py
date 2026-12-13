@@ -5,12 +5,14 @@ def is_int (data):
         return False
     
     for value in data:
+        
         if value == "":
             continue
         try:
             int(value)
         except ValueError:
             return False
+        
     return True
 
 def is_float(data):
@@ -24,6 +26,7 @@ def is_float(data):
             float(value)
         except ValueError:
             return False
+        
     return True
 
 def is_bool(data):
@@ -35,6 +38,7 @@ def is_bool(data):
             continue
         if value not in ('True','False'):
             return False
+        
     return True
 
 def get_column_type(data):
@@ -49,14 +53,17 @@ def get_column_type(data):
 
 def count_missing(data):
     res = 0
+
     for value in data:
         if value == "" or value is None:
             res += 1
+
     return res
 
 def transform_data(data):
     column_type = get_column_type(data)
     if column_type == 'int':
+
         for i in range(len(data)):
             try:
                 data[i] = int(data[i])
@@ -72,6 +79,7 @@ def transform_data(data):
 
 def analyze_column(data):
     d_type = get_column_type(data)
+
     if d_type in ('int','float'):
         transform_data(data)
         result = {'type' : d_type, 
@@ -83,4 +91,5 @@ def analyze_column(data):
     else:
         result = {'type' : d_type, 
                   'missing' : count_missing(data)}
+        
     return result
