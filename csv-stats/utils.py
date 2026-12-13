@@ -1,3 +1,5 @@
+from statistics import mean_f, max_f, min_f
+
 def is_int (data):
     if data == []:
         return False
@@ -42,7 +44,7 @@ def get_column_type(data):
 def count_missing(data):
     res = 0
     for value in data:
-        if value == "":
+        if value == "" or value is None:
             res += 1
     return res
 
@@ -61,3 +63,17 @@ def transform_data(data):
                 data[i] = float(data[i])
             except ValueError:
                 data[i] = None
+
+def analyze_column(data):
+    d_type = get_column_type(data)
+    if d_type in ('int','float'):
+        transform_data(data)
+        result = {'type' : d_type, 
+                  'missing' : count_missing(data),
+                  'min' : min_f(data),
+                  'max' : max_f(data),
+                  'mean' : mean_f(data)
+                  }
+    else:
+        result = {'type' : d_type, 'missing' : count_missing(data)}
+    return result

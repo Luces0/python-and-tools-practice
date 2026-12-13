@@ -1,4 +1,5 @@
 import csv
+
 from utils import get_column_type
 
 with open(r"C:\Projects\Assets\employee_dataset.csv", encoding="utf-8", newline="") as f:
