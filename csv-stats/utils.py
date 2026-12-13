@@ -19,3 +19,12 @@ def is_float(data):
         except ValueError:
             return False
     return True
+
+def is_bool(data):
+    if data == []:
+        return False
+    
+    for value in data:
+        if value not in ('True','False'):
+            return False
+    return True
