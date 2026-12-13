@@ -5,6 +5,8 @@ def is_int (data):
         return False
     
     for value in data:
+        if value == "":
+            continue
         try:
             int(value)
         except ValueError:
@@ -16,6 +18,8 @@ def is_float(data):
         return False
 
     for value in data:
+        if value == "":
+            continue
         try:
             float(value)
         except ValueError:
@@ -27,6 +31,8 @@ def is_bool(data):
         return False
     
     for value in data:
+        if value == "":
+            continue
         if value not in ('True','False'):
             return False
     return True
