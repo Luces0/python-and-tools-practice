@@ -38,3 +38,26 @@ def get_column_type(data):
         return 'float'
     else:
         return 'str'
+
+def count_missing(data):
+    res = 0
+    for value in data:
+        if value == "":
+            res += 1
+    return res
+
+def transform_data(data):
+    column_type = get_column_type(data)
+    if column_type == 'int':
+        for i in range(len(data)):
+            try:
+                data[i] = int(data[i])
+            except ValueError:
+                data[i] = None
+
+    elif column_type == 'float':
+        for i in range(len(data)):
+            try:
+                data[i] = float(data[i])
+            except ValueError:
+                data[i] = None
