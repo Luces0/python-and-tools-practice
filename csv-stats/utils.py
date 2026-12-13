@@ -81,5 +81,6 @@ def analyze_column(data):
                   'mean' : mean_f(data)
                   }
     else:
-        result = {'type' : d_type, 'missing' : count_missing(data)}
+        result = {'type' : d_type, 
+                  'missing' : count_missing(data)}
     return result
