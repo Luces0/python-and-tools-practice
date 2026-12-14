@@ -14,13 +14,14 @@
 
 # Используемые технологии:
 
-Python  
-Argparse  
-Pytest  
+- Python  
+- Argparse  
+- Pytest  
+- UV
 
 # Запуск приложения:
 
-python main.py Alex
+`uv run --directory greeting_CLI main.py Alex`  
 
 Пример вывода:
 
@@ -32,7 +33,7 @@ Hola, Alex!
 
 # Запуск тестов
 
-Для запуска автоматизированных тестов предусмотрен файл test_greetings.py.
+`uv run --directory greeting_CLI pytest`
 
 # О проекте
 

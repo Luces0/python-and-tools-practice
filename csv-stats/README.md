@@ -20,6 +20,7 @@
 ## Требования
 
 - Python 3.10 или новее.
+- UV
 
 Сторонние библиотеки не требуются.
 
@@ -28,7 +29,7 @@
 Запустите программу, указав путь к файлу:
 
 ```bash
-python main.py "C:\path\to\your\file.csv"
+uv run --directory csv-stats main.py path/to/file.csv
 ```
 
 ## Пример вывода
@@ -47,6 +48,7 @@ department           str                 0           -          -            -
 ## Используемые технологии
 
 - Python
+- UV
 - csv
 - argparse
 
