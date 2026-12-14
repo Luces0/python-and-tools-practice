@@ -53,6 +53,16 @@ name = "json-merger"
 version = "0.1.0"
 source = { virtual = "json-merger" }
 
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest" }]
+
 [[package]]
 name = "packaging"
 version = "26.4"

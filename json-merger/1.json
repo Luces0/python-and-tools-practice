@@ -1,7 +1,5 @@
 {
   "name": "Alice",
   "age": 28,
-  "isActive": true,
-  "roles": ["editor", "reviewer"],
-  "address": null
+  "isActive": true
 }
