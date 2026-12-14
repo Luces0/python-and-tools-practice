@@ -1,6 +1,7 @@
-import json
 import argparse
+import json
 from pathlib import Path
+
 
 def json_merge(*args):
     merged_json = {}
@@ -16,19 +17,14 @@ def open_json(path):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "files",
-        nargs="+",
-        type=Path,
-        help="Input JSON files"
-    )
+    parser.add_argument("files", nargs="+", type=Path, help="Input JSON files")
 
     parser.add_argument(
         "-o",
         "--output",
         type=Path,
         default=Path("merged.json"),
-        help="Output JSON file (default: merged.json)"
+        help="Output JSON file (default: merged.json)",
     )
     args = parser.parse_args()
 
