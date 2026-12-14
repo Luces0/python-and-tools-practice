@@ -9,7 +9,8 @@
 | Проект | Описание | Технологии |
 |---|---|---|
 | [Greeting CLI](./greeting_CLI/) | Консольная программа для генерации приветствий на трёх языках | Python, argparse, pytest |
-| [CSV-stats](./csv-stats/) | Читает CSV, выводит статистику по колонкам (тип, пропуски, мин/макс/среднее). (Без Pandas) | Python, CSV
+| [CSV Stats](./csv-stats/) | Анализ CSV-файлов: определение типов данных и расчёт статистики по столбцам (без Pandas) | Python, csv, argparse |
+| [JSON Merger](./json-merger/) | CLI-утилита для объединения нескольких JSON-файлов с разрешением конфликтов ключей, а так же с несколькими edge-case тестами | Python, json, argparse, pytest |
 
 ## Technologies & Tools
 
@@ -17,7 +18,7 @@
 
 - **Python** — основной язык программирования.
 - **Git & GitHub** — контроль версий и управление проектами.
-- **UV** — управление зависимостями и виртуальными окружениями.
+- **uv** — управление зависимостями и виртуальными окружениями.
 - **VS Code** — среда разработки.
 - **pytest** — автоматизированное тестирование.
 - **NumPy & Pandas** — работа с данными.
@@ -25,34 +26,40 @@
 
 ## Структура репозитория
 
-python-and-tools-practice/  
-├── csv-stats/  
-├── greeting_CLI/  
-├── json-merger/  
-├── pyproject.toml  
-├── uv.lock  
-├── .gitignore  
-└── README.md  
+```text
+python-and-tools-practice/
+├── csv-stats/
+├── greeting_CLI/
+├── json-merger/
+├── pyproject.toml
+├── uv.lock
+├── .gitignore
+└── README.md
+```
 
-Репозиторий организован как UV Workspace, что позволяет управлять несколькими самостоятельными проектами в рамках одного рабочего пространства.
+Репозиторий организован как **uv Workspace**, что позволяет управлять несколькими самостоятельными проектами в рамках одного рабочего пространства.
 
-Каждый проект имеет собственный pyproject.toml для управления зависимостями.
+Каждый проект имеет собственный `pyproject.toml` для управления зависимостями.
 
 ## Требования
 
-- Python 3.14+  
-- UV  
+- Python 3.14+
+- [uv](https://docs.astral.sh/uv/)
 
 ## Установка
 
 Клонируйте репозиторий:
 
-`git clone https://github.com/Luces0/python-and-tools-practice.git  `  
-`cd python-and-tools-practice `
+```bash
+git clone https://github.com/Luces0/python-and-tools-practice.git
+cd python-and-tools-practice
+```
 
 Синхронизируйте рабочее пространство:
 
-`uv sync`
+```bash
+uv sync
+```
 
 ## Learning Goals
 
