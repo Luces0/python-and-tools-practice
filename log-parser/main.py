@@ -5,29 +5,42 @@ from pathlib import Path
 
 
 def average(data):
-    if len(data) == 0:
+    if not data:
         return None
     return round(sum(data) / len(data), 3)
 
-def log_open():
+
+def read_log():
     try:
-        with open(Path(__file__).parent / "access.log", "r") as file:
-            return file.read()
+        with open(Path(__file__).parent / "access.log", "r", encoding="utf-8") as file:
+            ip = []
+            request_time = []
+
+            ip_pattern = re.compile(r"\d{1,3}(?:\.\d{1,3}){3}")
+            req_pattern = re.compile(r"\d+\.\d{3}")
+
+            for line in file:
+                ip_match = ip_pattern.search(line)
+                req_match = req_pattern.findall(line)
+
+                if ip_match:
+                    ip.append(ip_match.group())
+
+                if req_match:
+                    request_time.append(float(req_match[-1]))
+            return ip, request_time
+
     except FileNotFoundError:
-        print('File access.log not found')
+        print("File access.log not found")
         sys.exit(1)
 
 
-data = log_open()
-
-ip = re.findall(r"\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}", data)
-request_time = re.findall(r"\s\d+\.\d{3}", data)
-request_time = [float(num) for num in request_time]
+ip, request_time = read_log()
 top_ten = Counter(ip).most_common(10)
 
 average_time = average(request_time)
 
 print(
-    f"Top 10 ip addresses:\n{'\n'.join(f'{i[0]} -  {i[1]} requests ' for i in top_ten)}"
+    f"Top 10 ip addresses:\n{'\n'.join(f'{address} - {count} requests' for address, count in top_ten)}"
 )
 print(f"Average request time: {average_time} sec")
