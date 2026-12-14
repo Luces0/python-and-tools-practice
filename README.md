@@ -11,6 +11,7 @@
 | [Greeting CLI](./greeting_CLI/) | Консольная программа для генерации приветствий на трёх языках | Python, argparse, pytest |
 | [CSV Stats](./csv-stats/) | Анализ CSV-файлов: определение типов данных и расчёт статистики по столбцам (без Pandas) | Python, csv, argparse |
 | [JSON Merger](./json-merger/) | CLI-утилита для объединения нескольких JSON-файлов с разрешением конфликтов ключей, а так же с несколькими edge-case тестами | Python, json, argparse, pytest |
+| [Log Parser](./log-parser/) | Утилита для парса лога nginx, считает топ-10 IP по запросам и средний response time. | Python, re, collections.Counter, pathlib |
 
 ## Technologies & Tools
 
