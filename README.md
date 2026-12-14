@@ -17,10 +17,42 @@
 
 - **Python** — основной язык программирования.
 - **Git & GitHub** — контроль версий и управление проектами.
+- **UV** — управление зависимостями и виртуальными окружениями.
 - **VS Code** — среда разработки.
 - **pytest** — автоматизированное тестирование.
 - **NumPy & Pandas** — работа с данными.
 - **Matplotlib & Seaborn** — визуализация данных.
+
+## Структура репозитория
+
+python-and-tools-practice/  
+├── csv-stats/  
+├── greeting_CLI/  
+├── json-merger/  
+├── pyproject.toml  
+├── uv.lock  
+├── .gitignore  
+└── README.md  
+
+Репозиторий организован как UV Workspace, что позволяет управлять несколькими самостоятельными проектами в рамках одного рабочего пространства.
+
+Каждый проект имеет собственный pyproject.toml для управления зависимостями.
+
+## Требования
+
+- Python 3.14+  
+- UV  
+
+## Установка
+
+Клонируйте репозиторий:
+
+`git clone https://github.com/Luces0/python-and-tools-practice.git  `  
+`cd python-and-tools-practice `
+
+Синхронизируйте рабочее пространство:
+
+`uv sync`
 
 ## Learning Goals
 
