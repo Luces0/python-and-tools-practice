@@ -1,6 +1,13 @@
 import re
 from collections import Counter
 
+
+def average(data):
+    if len(data) == 0:
+        return 0
+    return round(sum(data) / len(data), 3)
+
+
 with open(r"C:\Projects\python-and-tools-practice\log-parser\access.log", "r") as file:
     data = file.read()
 
@@ -10,11 +17,9 @@ request_time = [float(num) for num in request_time]
 counts = Counter(ip)
 top_ten = counts.most_common(10)
 
-mean_time = round(sum(request_time) / len(request_time), 3)
+average_time = average(request_time)
 
 print(
-    f"Top 10 ip adresses:\n{'\n'.join(f'{top_ten[i][0]} -  {top_ten[i][1]} requests ' for i in range(len(top_ten)))}"
+    f"Top 10 ip addresses:\n{'\n'.join(f'{i[0]} -  {i[1]} requests ' for i in top_ten)}"
 )
-print(
-    f"Average request time: {mean_time} sec"
-)
+print(f"Average request time: {average_time} sec")
