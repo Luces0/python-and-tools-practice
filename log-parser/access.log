@@ -1,0 +1,1000 @@
+198.51.100.100 - - [14/Dec/2026:14:44:59 +0000] "GET /index.html HTTP/1.1" 200 4706 "-" "PostmanRuntime/7.43.0" 1.807
+192.168.1.15 - - [14/Dec/2026:08:17:21 +0000] "GET /admin HTTP/1.1" 302 688 "-" "PostmanRuntime/7.43.0" 0.054
+192.168.1.10 - - [14/Dec/2026:14:31:02 +0000] "GET /about HTTP/1.1" 200 10847 "-" "curl/8.5.0" 0.178
+192.0.2.44 - - [14/Dec/2026:15:54:45 +0000] "GET /products HTTP/1.1" 502 306 "-" "curl/8.5.0" 0.169
+198.51.100.42 - - [14/Dec/2026:09:57:35 +0000] "GET /products HTTP/1.1" 200 5714 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.046
+10.10.0.3 - - [14/Dec/2026:10:24:27 +0000] "GET /api/users HTTP/1.1" 403 911 "-" "curl/8.5.0" 0.219
+192.168.1.15 - - [14/Dec/2026:15:32:57 +0000] "GET /about HTTP/1.1" 200 10499 "-" "PostmanRuntime/7.43.0" 0.359
+198.51.100.7 - - [14/Dec/2026:08:25:01 +0000] "GET /robots.txt HTTP/1.1" 200 11034 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.066
+10.10.0.3 - - [14/Dec/2026:11:27:35 +0000] "POST /login HTTP/1.1" 200 4754 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.075
+198.51.100.42 - - [14/Dec/2026:14:06:00 +0000] "GET /api/users HTTP/1.1" 200 4574 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.266
+192.0.2.44 - - [14/Dec/2026:12:51:42 +0000] "POST /checkout HTTP/1.1" 200 4210 "-" "PostmanRuntime/7.43.0" 0.053
+198.51.100.7 - - [14/Dec/2026:15:40:18 +0000] "POST /checkout HTTP/1.1" 301 1116 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.078
+172.16.1.20 - - [14/Dec/2026:10:51:51 +0000] "GET /admin HTTP/1.1" 500 3683 "-" "curl/8.5.0" 0.158
+203.0.113.24 - - [14/Dec/2026:10:14:41 +0000] "GET /products HTTP/1.1" 200 9397 "-" "curl/8.5.0" 0.137
+172.16.1.20 - - [14/Dec/2026:11:17:41 +0000] "GET /admin HTTP/1.1" 302 3793 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.107
+203.0.113.24 - - [14/Dec/2026:15:12:34 +0000] "POST /checkout HTTP/1.1" 200 11349 "-" "curl/8.5.0" 0.099
+192.0.2.44 - - [14/Dec/2026:10:17:18 +0000] "GET /images/logo.png HTTP/1.1" 401 9264 "-" "PostmanRuntime/7.43.0" 0.287
+192.0.2.18 - - [14/Dec/2026:13:50:03 +0000] "GET /products HTTP/1.1" 502 5773 "-" "curl/8.5.0" 0.043
+192.168.1.10 - - [14/Dec/2026:10:23:50 +0000] "GET /robots.txt HTTP/1.1" 500 8401 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.230
+10.10.0.3 - - [14/Dec/2026:15:39:39 +0000] "POST /checkout HTTP/1.1" 200 10668 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.112
+192.0.2.18 - - [14/Dec/2026:15:05:14 +0000] "GET /login HTTP/1.1" 401 8889 "-" "curl/8.5.0" 0.464
+192.168.1.10 - - [14/Dec/2026:15:59:53 +0000] "GET /index.html HTTP/1.1" 301 5238 "-" "PostmanRuntime/7.43.0" 0.069
+192.168.1.15 - - [14/Dec/2026:12:25:24 +0000] "GET /index.html HTTP/1.1" 500 1333 "-" "PostmanRuntime/7.43.0" 0.024
+203.0.113.24 - - [14/Dec/2026:15:56:27 +0000] "GET /products HTTP/1.1" 401 10138 "-" "PostmanRuntime/7.43.0" 0.097
+192.0.2.18 - - [14/Dec/2026:09:49:51 +0000] "GET /robots.txt HTTP/1.1" 500 11880 "-" "PostmanRuntime/7.43.0" 0.160
+172.16.0.12 - - [14/Dec/2026:10:02:42 +0000] "GET /index.html HTTP/1.1" 200 1249 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.065
+192.0.2.44 - - [14/Dec/2026:08:38:46 +0000] "POST /login HTTP/1.1" 200 11797 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.140
+10.10.0.3 - - [14/Dec/2026:12:40:47 +0000] "GET /api/users HTTP/1.1" 200 4099 "-" "PostmanRuntime/7.43.0" 0.061
+203.0.113.24 - - [14/Dec/2026:13:14:41 +0000] "GET /robots.txt HTTP/1.1" 403 7944 "-" "curl/8.5.0" 0.057
+198.51.100.7 - - [14/Dec/2026:13:59:53 +0000] "GET /index.html HTTP/1.1" 200 7262 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.079
+198.51.100.100 - - [14/Dec/2026:08:53:44 +0000] "POST /checkout HTTP/1.1" 404 1193 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.091
+198.51.100.7 - - [14/Dec/2026:12:52:53 +0000] "POST /login HTTP/1.1" 200 7550 "-" "curl/8.5.0" 0.061
+198.51.100.7 - - [14/Dec/2026:12:02:00 +0000] "GET /api/search?q=python HTTP/1.1" 200 9216 "-" "PostmanRuntime/7.43.0" 0.023
+10.10.0.3 - - [14/Dec/2026:14:51:32 +0000] "GET / HTTP/1.1" 200 4072 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.045
+10.10.0.3 - - [14/Dec/2026:09:29:54 +0000] "POST /api/orders HTTP/1.1" 200 6409 "-" "curl/8.5.0" 0.036
+203.0.113.81 - - [14/Dec/2026:14:38:57 +0000] "POST /api/orders HTTP/1.1" 500 9305 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.171
+203.0.113.81 - - [14/Dec/2026:13:16:18 +0000] "POST /login HTTP/1.1" 200 9083 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.046
+192.0.2.44 - - [14/Dec/2026:15:45:41 +0000] "GET /images/logo.png HTTP/1.1" 401 8901 "-" "PostmanRuntime/7.43.0" 0.055
+192.168.1.15 - - [14/Dec/2026:11:40:30 +0000] "POST /checkout HTTP/1.1" 200 2164 "-" "PostmanRuntime/7.43.0" 0.453
+192.0.2.44 - - [14/Dec/2026:08:44:46 +0000] "GET / HTTP/1.1" 403 7068 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.182
+172.16.1.20 - - [14/Dec/2026:14:05:45 +0000] "GET /products HTTP/1.1" 200 11934 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.078
+198.51.100.100 - - [14/Dec/2026:12:09:42 +0000] "POST /checkout HTTP/1.1" 200 5380 "-" "PostmanRuntime/7.43.0" 0.122
+198.51.100.7 - - [14/Dec/2026:09:12:20 +0000] "GET /about HTTP/1.1" 200 5918 "-" "PostmanRuntime/7.43.0" 0.090
+203.0.113.5 - - [14/Dec/2026:15:20:47 +0000] "GET /products HTTP/1.1" 403 10914 "-" "PostmanRuntime/7.43.0" 0.125
+203.0.113.81 - - [14/Dec/2026:08:56:34 +0000] "POST /logout HTTP/1.1" 404 2400 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.164
+192.0.2.44 - - [14/Dec/2026:11:07:15 +0000] "POST /login HTTP/1.1" 500 3535 "-" "PostmanRuntime/7.43.0" 0.637
+172.16.0.12 - - [14/Dec/2026:08:50:24 +0000] "GET /products HTTP/1.1" 200 10592 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.096
+198.51.100.42 - - [14/Dec/2026:13:47:56 +0000] "GET /missing-page HTTP/1.1" 200 4491 "-" "curl/8.5.0" 0.048
+203.0.113.99 - - [14/Dec/2026:08:41:05 +0000] "GET / HTTP/1.1" 200 11521 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.375
+192.0.2.44 - - [14/Dec/2026:11:54:43 +0000] "GET /about HTTP/1.1" 200 2288 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.041
+172.16.1.20 - - [14/Dec/2026:14:12:29 +0000] "GET /api/users HTTP/1.1" 200 4288 "-" "PostmanRuntime/7.43.0" 0.158
+172.16.1.20 - - [14/Dec/2026:13:38:57 +0000] "GET /api/search?q=python HTTP/1.1" 302 2732 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.238
+192.0.2.18 - - [14/Dec/2026:11:45:10 +0000] "GET /missing-page HTTP/1.1" 200 606 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.214
+203.0.113.81 - - [14/Dec/2026:14:22:59 +0000] "GET /login HTTP/1.1" 502 1971 "-" "curl/8.5.0" 0.094
+198.51.100.7 - - [14/Dec/2026:11:10:57 +0000] "POST /login HTTP/1.1" 400 5200 "-" "curl/8.5.0" 0.036
+198.51.100.42 - - [14/Dec/2026:15:02:20 +0000] "GET /products HTTP/1.1" 200 4773 "-" "PostmanRuntime/7.43.0" 0.073
+198.51.100.42 - - [14/Dec/2026:15:58:58 +0000] "GET / HTTP/1.1" 200 4479 "-" "curl/8.5.0" 0.077
+198.51.100.42 - - [14/Dec/2026:10:51:18 +0000] "GET /robots.txt HTTP/1.1" 502 7349 "-" "curl/8.5.0" 0.149
+172.16.1.20 - - [14/Dec/2026:10:19:06 +0000] "GET /admin HTTP/1.1" 200 927 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.393
+198.51.100.42 - - [14/Dec/2026:14:02:45 +0000] "POST /api/orders HTTP/1.1" 200 5609 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.183
+203.0.113.5 - - [14/Dec/2026:12:36:57 +0000] "POST /logout HTTP/1.1" 200 5267 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.156
+203.0.113.99 - - [14/Dec/2026:11:49:37 +0000] "GET /login HTTP/1.1" 200 11094 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.467
+10.0.0.5 - - [14/Dec/2026:10:45:57 +0000] "GET /about HTTP/1.1" 200 4900 "-" "PostmanRuntime/7.43.0" 0.017
+198.51.100.100 - - [14/Dec/2026:12:01:16 +0000] "GET /api/users HTTP/1.1" 400 7444 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.181
+198.51.100.100 - - [14/Dec/2026:12:41:30 +0000] "GET /index.html HTTP/1.1" 200 11076 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.146
+198.51.100.100 - - [14/Dec/2026:15:20:29 +0000] "GET /products HTTP/1.1" 200 3462 "-" "PostmanRuntime/7.43.0" 0.218
+198.51.100.7 - - [14/Dec/2026:11:29:42 +0000] "GET /robots.txt HTTP/1.1" 500 8299 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.094
+172.16.1.20 - - [14/Dec/2026:08:58:12 +0000] "GET /missing-page HTTP/1.1" 502 7165 "-" "PostmanRuntime/7.43.0" 0.015
+172.16.0.12 - - [14/Dec/2026:10:16:05 +0000] "GET / HTTP/1.1" 401 2188 "-" "PostmanRuntime/7.43.0" 0.082
+203.0.113.99 - - [14/Dec/2026:14:52:28 +0000] "GET /admin HTTP/1.1" 301 7451 "-" "PostmanRuntime/7.43.0" 0.192
+10.0.0.5 - - [14/Dec/2026:12:03:31 +0000] "GET /api/search?q=python HTTP/1.1" 401 2807 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.209
+192.0.2.18 - - [14/Dec/2026:10:31:26 +0000] "POST /login HTTP/1.1" 404 8740 "-" "curl/8.5.0" 0.108
+192.168.1.15 - - [14/Dec/2026:10:08:03 +0000] "GET /robots.txt HTTP/1.1" 200 4651 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.013
+203.0.113.24 - - [14/Dec/2026:11:29:11 +0000] "GET /login HTTP/1.1" 200 11569 "-" "curl/8.5.0" 0.060
+10.0.0.5 - - [14/Dec/2026:12:14:27 +0000] "GET /api/users HTTP/1.1" 401 7012 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.057
+10.10.0.3 - - [14/Dec/2026:13:14:24 +0000] "POST /logout HTTP/1.1" 502 6432 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.064
+192.0.2.18 - - [14/Dec/2026:12:53:56 +0000] "POST /api/orders HTTP/1.1" 302 9147 "-" "curl/8.5.0" 0.108
+192.168.1.10 - - [14/Dec/2026:14:05:17 +0000] "POST /api/orders HTTP/1.1" 301 11327 "-" "curl/8.5.0" 0.488
+172.16.1.20 - - [14/Dec/2026:12:51:42 +0000] "GET /login HTTP/1.1" 403 641 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.435
+192.168.1.15 - - [14/Dec/2026:09:14:06 +0000] "POST /checkout HTTP/1.1" 302 7764 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.061
+198.51.100.7 - - [14/Dec/2026:11:04:19 +0000] "GET /images/logo.png HTTP/1.1" 301 6411 "-" "curl/8.5.0" 0.058
+192.168.1.10 - - [14/Dec/2026:08:28:26 +0000] "GET /robots.txt HTTP/1.1" 401 5933 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.074
+192.0.2.18 - - [14/Dec/2026:09:48:52 +0000] "GET / HTTP/1.1" 200 533 "-" "curl/8.5.0" 0.138
+198.51.100.100 - - [14/Dec/2026:09:59:02 +0000] "GET /index.html HTTP/1.1" 403 7819 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.359
+192.0.2.44 - - [14/Dec/2026:14:32:19 +0000] "GET /admin HTTP/1.1" 500 2076 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.175
+192.168.1.15 - - [14/Dec/2026:10:50:22 +0000] "GET /admin HTTP/1.1" 200 9633 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.067
+192.0.2.44 - - [14/Dec/2026:10:12:37 +0000] "GET /robots.txt HTTP/1.1" 404 1869 "-" "PostmanRuntime/7.43.0" 0.163
+192.0.2.18 - - [14/Dec/2026:13:09:04 +0000] "GET /index.html HTTP/1.1" 502 872 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.077
+192.168.1.15 - - [14/Dec/2026:11:06:21 +0000] "GET /about HTTP/1.1" 404 407 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.328
+10.0.0.5 - - [14/Dec/2026:12:44:56 +0000] "GET /login HTTP/1.1" 500 10857 "-" "PostmanRuntime/7.43.0" 0.021
+192.0.2.18 - - [14/Dec/2026:11:57:52 +0000] "GET /images/logo.png HTTP/1.1" 400 9907 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.013
+203.0.113.81 - - [14/Dec/2026:10:13:10 +0000] "POST /logout HTTP/1.1" 400 7813 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.148
+192.168.1.10 - - [14/Dec/2026:09:39:18 +0000] "GET /images/logo.png HTTP/1.1" 301 8188 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.016
+203.0.113.81 - - [14/Dec/2026:14:22:56 +0000] "POST /logout HTTP/1.1" 403 4726 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.130
+192.168.1.15 - - [14/Dec/2026:11:41:57 +0000] "POST /login HTTP/1.1" 500 8204 "-" "curl/8.5.0" 0.122
+198.51.100.100 - - [14/Dec/2026:12:04:45 +0000] "GET /robots.txt HTTP/1.1" 400 482 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.054
+203.0.113.81 - - [14/Dec/2026:11:21:32 +0000] "POST /checkout HTTP/1.1" 403 7953 "-" "PostmanRuntime/7.43.0" 0.124
+198.51.100.42 - - [14/Dec/2026:12:07:48 +0000] "GET /api/users HTTP/1.1" 500 4638 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.078
+198.51.100.42 - - [14/Dec/2026:12:52:39 +0000] "GET /index.html HTTP/1.1" 500 11507 "-" "curl/8.5.0" 0.064
+203.0.113.81 - - [14/Dec/2026:14:55:10 +0000] "GET /robots.txt HTTP/1.1" 403 8795 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.212
+203.0.113.24 - - [14/Dec/2026:14:26:40 +0000] "GET /products HTTP/1.1" 200 8951 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.047
+198.51.100.100 - - [14/Dec/2026:12:28:05 +0000] "GET /api/search?q=python HTTP/1.1" 502 1880 "-" "curl/8.5.0" 0.368
+172.16.0.12 - - [14/Dec/2026:09:40:41 +0000] "GET /images/logo.png HTTP/1.1" 301 1041 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.108
+203.0.113.24 - - [14/Dec/2026:13:07:23 +0000] "GET /login HTTP/1.1" 502 5178 "-" "PostmanRuntime/7.43.0" 0.052
+192.0.2.18 - - [14/Dec/2026:13:25:33 +0000] "POST /api/orders HTTP/1.1" 403 10332 "-" "curl/8.5.0" 0.050
+172.16.1.20 - - [14/Dec/2026:15:49:45 +0000] "GET /images/logo.png HTTP/1.1" 200 9842 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.170
+192.0.2.18 - - [14/Dec/2026:09:55:14 +0000] "POST /login HTTP/1.1" 404 4535 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.144
+203.0.113.99 - - [14/Dec/2026:08:01:27 +0000] "GET /index.html HTTP/1.1" 200 6893 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.094
+192.168.1.10 - - [14/Dec/2026:14:26:05 +0000] "POST /login HTTP/1.1" 200 4832 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.185
+172.16.1.20 - - [14/Dec/2026:15:12:07 +0000] "GET /products HTTP/1.1" 502 10440 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.208
+10.0.0.5 - - [14/Dec/2026:10:02:46 +0000] "GET /index.html HTTP/1.1" 401 10810 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.057
+192.168.1.15 - - [14/Dec/2026:15:12:52 +0000] "GET / HTTP/1.1" 200 5239 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.233
+172.16.0.12 - - [14/Dec/2026:14:16:06 +0000] "GET /index.html HTTP/1.1" 400 5182 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.111
+192.0.2.44 - - [14/Dec/2026:14:41:09 +0000] "GET / HTTP/1.1" 302 5480 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.128
+198.51.100.100 - - [14/Dec/2026:13:20:38 +0000] "GET /api/search?q=python HTTP/1.1" 403 539 "-" "curl/8.5.0" 0.215
+172.16.1.20 - - [14/Dec/2026:13:19:40 +0000] "GET /products HTTP/1.1" 200 7341 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.159
+172.16.0.12 - - [14/Dec/2026:11:02:01 +0000] "GET /api/users HTTP/1.1" 302 5460 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.572
+10.0.0.5 - - [14/Dec/2026:10:37:24 +0000] "GET /robots.txt HTTP/1.1" 400 11055 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.126
+203.0.113.81 - - [14/Dec/2026:15:01:54 +0000] "GET /api/users HTTP/1.1" 200 6822 "-" "PostmanRuntime/7.43.0" 0.105
+198.51.100.42 - - [14/Dec/2026:12:32:14 +0000] "GET /admin HTTP/1.1" 502 10446 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.102
+203.0.113.99 - - [14/Dec/2026:11:59:16 +0000] "GET /login HTTP/1.1" 200 11640 "-" "PostmanRuntime/7.43.0" 0.108
+192.0.2.18 - - [14/Dec/2026:09:26:29 +0000] "POST /login HTTP/1.1" 500 5291 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.129
+198.51.100.7 - - [14/Dec/2026:12:12:00 +0000] "GET /api/search?q=python HTTP/1.1" 200 2124 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.141
+203.0.113.99 - - [14/Dec/2026:11:46:54 +0000] "GET /robots.txt HTTP/1.1" 200 8105 "-" "PostmanRuntime/7.43.0" 0.124
+203.0.113.99 - - [14/Dec/2026:15:51:52 +0000] "GET /robots.txt HTTP/1.1" 200 1343 "-" "curl/8.5.0" 0.026
+198.51.100.42 - - [14/Dec/2026:12:37:17 +0000] "POST /logout HTTP/1.1" 502 4577 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.205
+10.10.0.3 - - [14/Dec/2026:14:00:24 +0000] "GET /admin HTTP/1.1" 403 8222 "-" "curl/8.5.0" 0.274
+198.51.100.42 - - [14/Dec/2026:14:56:37 +0000] "GET /api/users HTTP/1.1" 401 9103 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.009
+203.0.113.5 - - [14/Dec/2026:11:29:09 +0000] "POST /login HTTP/1.1" 403 4026 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.254
+203.0.113.5 - - [14/Dec/2026:15:23:08 +0000] "GET /images/logo.png HTTP/1.1" 500 6446 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.070
+172.16.0.12 - - [14/Dec/2026:12:34:19 +0000] "GET / HTTP/1.1" 200 9869 "-" "curl/8.5.0" 0.086
+192.168.1.15 - - [14/Dec/2026:08:08:22 +0000] "GET /about HTTP/1.1" 400 2561 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.077
+192.168.1.15 - - [14/Dec/2026:10:24:44 +0000] "GET /images/logo.png HTTP/1.1" 502 5746 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.147
+10.10.0.3 - - [14/Dec/2026:15:49:18 +0000] "GET /api/users HTTP/1.1" 404 8942 "-" "curl/8.5.0" 0.087
+10.10.0.3 - - [14/Dec/2026:13:37:12 +0000] "GET /about HTTP/1.1" 200 1321 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.035
+198.51.100.7 - - [14/Dec/2026:11:57:00 +0000] "GET /robots.txt HTTP/1.1" 200 1812 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.370
+172.16.0.12 - - [14/Dec/2026:10:43:32 +0000] "GET /login HTTP/1.1" 500 674 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.070
+198.51.100.7 - - [14/Dec/2026:13:09:04 +0000] "GET /about HTTP/1.1" 302 11370 "-" "curl/8.5.0" 1.737
+192.0.2.44 - - [14/Dec/2026:12:31:47 +0000] "POST /checkout HTTP/1.1" 200 9754 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.045
+172.16.0.12 - - [14/Dec/2026:08:05:07 +0000] "GET /products HTTP/1.1" 404 7822 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.048
+192.0.2.44 - - [14/Dec/2026:11:51:43 +0000] "GET /products HTTP/1.1" 404 11510 "-" "curl/8.5.0" 0.057
+192.168.1.15 - - [14/Dec/2026:13:12:20 +0000] "POST /login HTTP/1.1" 302 6081 "-" "PostmanRuntime/7.43.0" 0.149
+10.10.0.3 - - [14/Dec/2026:14:46:41 +0000] "POST /checkout HTTP/1.1" 502 1003 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.181
+198.51.100.7 - - [14/Dec/2026:13:39:05 +0000] "POST /checkout HTTP/1.1" 200 4306 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.266
+198.51.100.100 - - [14/Dec/2026:13:52:59 +0000] "GET /index.html HTTP/1.1" 404 845 "-" "PostmanRuntime/7.43.0" 0.069
+198.51.100.42 - - [14/Dec/2026:08:49:13 +0000] "GET /robots.txt HTTP/1.1" 200 5035 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.074
+203.0.113.24 - - [14/Dec/2026:15:58:39 +0000] "GET /missing-page HTTP/1.1" 401 6194 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.181
+203.0.113.81 - - [14/Dec/2026:15:20:27 +0000] "POST /logout HTTP/1.1" 400 5035 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.185
+172.16.0.12 - - [14/Dec/2026:14:51:52 +0000] "GET /index.html HTTP/1.1" 200 3896 "-" "curl/8.5.0" 0.665
+10.10.0.3 - - [14/Dec/2026:11:19:45 +0000] "GET /missing-page HTTP/1.1" 401 1679 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.121
+192.0.2.44 - - [14/Dec/2026:11:22:52 +0000] "POST /api/orders HTTP/1.1" 404 1975 "-" "PostmanRuntime/7.43.0" 0.174
+172.16.1.20 - - [14/Dec/2026:13:33:11 +0000] "GET /about HTTP/1.1" 301 3826 "-" "curl/8.5.0" 0.193
+172.16.1.20 - - [14/Dec/2026:13:54:34 +0000] "GET /robots.txt HTTP/1.1" 200 6889 "-" "PostmanRuntime/7.43.0" 0.056
+203.0.113.24 - - [14/Dec/2026:11:22:37 +0000] "POST /api/orders HTTP/1.1" 400 11185 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.127
+172.16.1.20 - - [14/Dec/2026:08:54:04 +0000] "POST /api/orders HTTP/1.1" 404 8217 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 1.498
+192.168.1.10 - - [14/Dec/2026:09:58:39 +0000] "GET /robots.txt HTTP/1.1" 301 7464 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.100
+192.168.1.15 - - [14/Dec/2026:12:57:21 +0000] "POST /checkout HTTP/1.1" 301 10764 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.080
+192.168.1.15 - - [14/Dec/2026:08:50:03 +0000] "GET /api/search?q=python HTTP/1.1" 400 11058 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.037
+192.168.1.10 - - [14/Dec/2026:10:13:01 +0000] "GET /missing-page HTTP/1.1" 301 2263 "-" "PostmanRuntime/7.43.0" 0.182
+198.51.100.7 - - [14/Dec/2026:15:24:02 +0000] "GET /admin HTTP/1.1" 200 4017 "-" "PostmanRuntime/7.43.0" 0.084
+192.168.1.10 - - [14/Dec/2026:09:10:59 +0000] "GET /products HTTP/1.1" 200 9050 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.073
+203.0.113.24 - - [14/Dec/2026:15:11:26 +0000] "GET / HTTP/1.1" 301 4098 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.125
+192.168.1.10 - - [14/Dec/2026:11:49:54 +0000] "GET /login HTTP/1.1" 500 8819 "-" "PostmanRuntime/7.43.0" 0.099
+192.168.1.15 - - [14/Dec/2026:10:00:59 +0000] "GET /images/logo.png HTTP/1.1" 401 10277 "-" "curl/8.5.0" 0.317
+198.51.100.100 - - [14/Dec/2026:12:21:35 +0000] "GET / HTTP/1.1" 200 6780 "-" "curl/8.5.0" 0.099
+192.168.1.15 - - [14/Dec/2026:10:55:54 +0000] "POST /logout HTTP/1.1" 200 10166 "-" "PostmanRuntime/7.43.0" 0.064
+198.51.100.100 - - [14/Dec/2026:14:28:55 +0000] "GET /admin HTTP/1.1" 401 5527 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.074
+172.16.0.12 - - [14/Dec/2026:11:54:56 +0000] "GET /about HTTP/1.1" 403 1824 "-" "PostmanRuntime/7.43.0" 0.175
+203.0.113.5 - - [14/Dec/2026:11:54:52 +0000] "GET /api/search?q=python HTTP/1.1" 200 7598 "-" "curl/8.5.0" 0.275
+10.0.0.5 - - [14/Dec/2026:08:51:55 +0000] "POST /api/orders HTTP/1.1" 500 5320 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.082
+203.0.113.24 - - [14/Dec/2026:08:36:39 +0000] "POST /checkout HTTP/1.1" 400 1694 "-" "PostmanRuntime/7.43.0" 0.291
+203.0.113.99 - - [14/Dec/2026:14:05:54 +0000] "GET /about HTTP/1.1" 301 2202 "-" "curl/8.5.0" 0.042
+10.10.0.3 - - [14/Dec/2026:08:28:05 +0000] "POST /logout HTTP/1.1" 500 4912 "-" "PostmanRuntime/7.43.0" 0.137
+203.0.113.99 - - [14/Dec/2026:13:58:39 +0000] "POST /login HTTP/1.1" 200 8100 "-" "PostmanRuntime/7.43.0" 0.072
+198.51.100.42 - - [14/Dec/2026:10:32:08 +0000] "GET /index.html HTTP/1.1" 502 9606 "-" "PostmanRuntime/7.43.0" 0.057
+192.0.2.18 - - [14/Dec/2026:13:35:05 +0000] "GET /api/search?q=python HTTP/1.1" 403 11258 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.135
+192.168.1.10 - - [14/Dec/2026:14:23:46 +0000] "GET /login HTTP/1.1" 200 5262 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.270
+10.10.0.3 - - [14/Dec/2026:13:58:59 +0000] "GET /login HTTP/1.1" 403 6766 "-" "curl/8.5.0" 0.118
+198.51.100.42 - - [14/Dec/2026:10:50:11 +0000] "GET /login HTTP/1.1" 301 5514 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.267
+172.16.1.20 - - [14/Dec/2026:09:25:58 +0000] "GET / HTTP/1.1" 200 10322 "-" "PostmanRuntime/7.43.0" 0.097
+172.16.0.12 - - [14/Dec/2026:09:57:43 +0000] "POST /api/orders HTTP/1.1" 200 8594 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.044
+198.51.100.100 - - [14/Dec/2026:12:25:45 +0000] "POST /checkout HTTP/1.1" 403 8833 "-" "curl/8.5.0" 0.141
+192.0.2.44 - - [14/Dec/2026:09:51:38 +0000] "GET / HTTP/1.1" 200 5138 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.185
+192.168.1.10 - - [14/Dec/2026:11:55:11 +0000] "GET /images/logo.png HTTP/1.1" 500 3078 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.037
+203.0.113.99 - - [14/Dec/2026:15:20:17 +0000] "GET /about HTTP/1.1" 404 6002 "-" "curl/8.5.0" 0.141
+203.0.113.81 - - [14/Dec/2026:08:11:23 +0000] "GET /index.html HTTP/1.1" 302 5521 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.093
+192.168.1.15 - - [14/Dec/2026:10:12:52 +0000] "POST /api/orders HTTP/1.1" 200 7338 "-" "curl/8.5.0" 0.143
+10.10.0.3 - - [14/Dec/2026:11:05:25 +0000] "GET /products HTTP/1.1" 500 3830 "-" "PostmanRuntime/7.43.0" 0.084
+198.51.100.100 - - [14/Dec/2026:12:38:30 +0000] "GET /index.html HTTP/1.1" 401 3376 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.261
+198.51.100.7 - - [14/Dec/2026:10:19:47 +0000] "GET /index.html HTTP/1.1" 200 3432 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.065
+203.0.113.24 - - [14/Dec/2026:12:29:51 +0000] "GET /missing-page HTTP/1.1" 404 7801 "-" "curl/8.5.0" 0.474
+198.51.100.100 - - [14/Dec/2026:13:51:09 +0000] "POST /logout HTTP/1.1" 403 10608 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.297
+203.0.113.24 - - [14/Dec/2026:12:16:05 +0000] "GET /images/logo.png HTTP/1.1" 200 7445 "-" "PostmanRuntime/7.43.0" 0.269
+192.168.1.10 - - [14/Dec/2026:08:40:31 +0000] "GET /api/users HTTP/1.1" 401 5285 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.105
+10.10.0.3 - - [14/Dec/2026:13:52:04 +0000] "GET /products HTTP/1.1" 200 1679 "-" "curl/8.5.0" 0.153
+192.0.2.44 - - [14/Dec/2026:14:43:32 +0000] "GET /about HTTP/1.1" 502 872 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.077
+198.51.100.42 - - [14/Dec/2026:12:33:48 +0000] "GET /admin HTTP/1.1" 400 2671 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.348
+203.0.113.5 - - [14/Dec/2026:13:52:52 +0000] "GET /index.html HTTP/1.1" 401 3027 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.140
+10.0.0.5 - - [14/Dec/2026:11:04:47 +0000] "POST /api/orders HTTP/1.1" 502 11323 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.210
+192.168.1.15 - - [14/Dec/2026:13:04:43 +0000] "GET /api/users HTTP/1.1" 200 11314 "-" "PostmanRuntime/7.43.0" 0.090
+10.10.0.3 - - [14/Dec/2026:08:44:30 +0000] "GET /login HTTP/1.1" 301 9747 "-" "curl/8.5.0" 0.052
+203.0.113.24 - - [14/Dec/2026:08:46:16 +0000] "GET /admin HTTP/1.1" 500 5272 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.139
+10.10.0.3 - - [14/Dec/2026:14:23:50 +0000] "GET /login HTTP/1.1" 404 11429 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.178
+198.51.100.42 - - [14/Dec/2026:09:56:58 +0000] "GET /products HTTP/1.1" 200 5798 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.366
+203.0.113.24 - - [14/Dec/2026:10:41:32 +0000] "GET /login HTTP/1.1" 200 1857 "-" "PostmanRuntime/7.43.0" 0.113
+192.168.1.10 - - [14/Dec/2026:15:58:37 +0000] "POST /checkout HTTP/1.1" 301 10325 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.049
+203.0.113.24 - - [14/Dec/2026:15:01:07 +0000] "GET /api/search?q=python HTTP/1.1" 500 10435 "-" "curl/8.5.0" 0.184
+192.168.1.10 - - [14/Dec/2026:14:09:23 +0000] "POST /api/orders HTTP/1.1" 301 11989 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.058
+192.0.2.18 - - [14/Dec/2026:12:05:10 +0000] "GET /robots.txt HTTP/1.1" 502 4033 "-" "curl/8.5.0" 0.119
+172.16.1.20 - - [14/Dec/2026:11:20:53 +0000] "GET /api/search?q=python HTTP/1.1" 200 11313 "-" "curl/8.5.0" 0.103
+203.0.113.99 - - [14/Dec/2026:09:28:30 +0000] "GET /about HTTP/1.1" 302 3471 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.179
+192.168.1.10 - - [14/Dec/2026:15:57:23 +0000] "POST /checkout HTTP/1.1" 400 6281 "-" "PostmanRuntime/7.43.0" 0.120
+10.10.0.3 - - [14/Dec/2026:08:45:48 +0000] "GET /index.html HTTP/1.1" 200 2826 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.047
+10.10.0.3 - - [14/Dec/2026:08:14:33 +0000] "GET /images/logo.png HTTP/1.1" 301 6997 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.032
+10.0.0.5 - - [14/Dec/2026:10:02:37 +0000] "GET /index.html HTTP/1.1" 301 661 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.084
+192.0.2.18 - - [14/Dec/2026:08:20:55 +0000] "GET /login HTTP/1.1" 200 4900 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.328
+192.0.2.18 - - [14/Dec/2026:12:04:59 +0000] "GET /robots.txt HTTP/1.1" 400 10281 "-" "PostmanRuntime/7.43.0" 0.015
+203.0.113.5 - - [14/Dec/2026:11:51:09 +0000] "GET /admin HTTP/1.1" 401 2021 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.182
+192.168.1.10 - - [14/Dec/2026:13:48:57 +0000] "POST /login HTTP/1.1" 302 10404 "-" "curl/8.5.0" 0.104
+192.0.2.44 - - [14/Dec/2026:13:45:07 +0000] "GET /about HTTP/1.1" 200 8643 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.160
+10.0.0.5 - - [14/Dec/2026:11:12:41 +0000] "GET / HTTP/1.1" 403 4141 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.125
+203.0.113.99 - - [14/Dec/2026:12:47:17 +0000] "GET /api/users HTTP/1.1" 200 9114 "-" "PostmanRuntime/7.43.0" 0.262
+192.168.1.10 - - [14/Dec/2026:08:23:46 +0000] "POST /api/orders HTTP/1.1" 400 10614 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.086
+198.51.100.42 - - [14/Dec/2026:11:08:18 +0000] "GET /missing-page HTTP/1.1" 200 4150 "-" "PostmanRuntime/7.43.0" 0.262
+203.0.113.5 - - [14/Dec/2026:09:12:51 +0000] "GET /missing-page HTTP/1.1" 301 926 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.082
+10.10.0.3 - - [14/Dec/2026:12:13:44 +0000] "GET /missing-page HTTP/1.1" 404 11593 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.107
+192.168.1.15 - - [14/Dec/2026:12:09:57 +0000] "GET /robots.txt HTTP/1.1" 502 805 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.082
+172.16.1.20 - - [14/Dec/2026:10:49:20 +0000] "GET / HTTP/1.1" 301 8644 "-" "curl/8.5.0" 0.052
+203.0.113.81 - - [14/Dec/2026:13:53:17 +0000] "GET / HTTP/1.1" 502 3331 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.013
+10.10.0.3 - - [14/Dec/2026:10:29:12 +0000] "POST /checkout HTTP/1.1" 301 2239 "-" "curl/8.5.0" 0.230
+203.0.113.5 - - [14/Dec/2026:11:05:09 +0000] "GET /images/logo.png HTTP/1.1" 302 3260 "-" "PostmanRuntime/7.43.0" 0.110
+203.0.113.81 - - [14/Dec/2026:14:37:05 +0000] "GET /missing-page HTTP/1.1" 200 7155 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.026
+203.0.113.99 - - [14/Dec/2026:08:56:01 +0000] "GET /products HTTP/1.1" 301 1511 "-" "curl/8.5.0" 0.079
+192.0.2.44 - - [14/Dec/2026:09:31:00 +0000] "GET /robots.txt HTTP/1.1" 302 11501 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.096
+192.0.2.44 - - [14/Dec/2026:13:49:14 +0000] "POST /api/orders HTTP/1.1" 200 1139 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.022
+203.0.113.99 - - [14/Dec/2026:14:11:02 +0000] "GET /missing-page HTTP/1.1" 500 2821 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.218
+203.0.113.24 - - [14/Dec/2026:15:05:10 +0000] "GET /index.html HTTP/1.1" 200 10770 "-" "PostmanRuntime/7.43.0" 0.082
+192.168.1.10 - - [14/Dec/2026:14:10:51 +0000] "GET /admin HTTP/1.1" 200 7571 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.295
+192.0.2.44 - - [14/Dec/2026:11:20:24 +0000] "GET /login HTTP/1.1" 401 6721 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.078
+192.168.1.10 - - [14/Dec/2026:12:32:32 +0000] "GET /robots.txt HTTP/1.1" 200 8682 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.078
+192.0.2.18 - - [14/Dec/2026:12:03:43 +0000] "GET /products HTTP/1.1" 500 3715 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.341
+203.0.113.24 - - [14/Dec/2026:12:06:52 +0000] "GET /api/search?q=python HTTP/1.1" 200 3028 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.297
+192.0.2.18 - - [14/Dec/2026:14:04:43 +0000] "POST /checkout HTTP/1.1" 301 5892 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.210
+172.16.1.20 - - [14/Dec/2026:14:28:44 +0000] "GET /products HTTP/1.1" 200 11825 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.252
+198.51.100.7 - - [14/Dec/2026:10:09:17 +0000] "GET /missing-page HTTP/1.1" 200 8294 "-" "PostmanRuntime/7.43.0" 0.044
+203.0.113.24 - - [14/Dec/2026:08:35:54 +0000] "GET /admin HTTP/1.1" 200 5267 "-" "curl/8.5.0" 0.068
+203.0.113.99 - - [14/Dec/2026:11:43:36 +0000] "POST /api/orders HTTP/1.1" 502 9619 "-" "PostmanRuntime/7.43.0" 0.158
+198.51.100.42 - - [14/Dec/2026:13:01:05 +0000] "GET /login HTTP/1.1" 502 10682 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.186
+10.0.0.5 - - [14/Dec/2026:15:34:03 +0000] "GET /about HTTP/1.1" 200 2234 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.115
+198.51.100.42 - - [14/Dec/2026:10:03:08 +0000] "POST /logout HTTP/1.1" 500 5869 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.397
+10.10.0.3 - - [14/Dec/2026:09:47:12 +0000] "GET /index.html HTTP/1.1" 200 10604 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.263
+192.0.2.44 - - [14/Dec/2026:12:34:28 +0000] "GET /about HTTP/1.1" 200 10701 "-" "PostmanRuntime/7.43.0" 0.028
+198.51.100.42 - - [14/Dec/2026:08:22:29 +0000] "GET /api/search?q=python HTTP/1.1" 403 664 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.184
+192.0.2.18 - - [14/Dec/2026:13:37:34 +0000] "GET /admin HTTP/1.1" 302 10669 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.132
+172.16.0.12 - - [14/Dec/2026:15:20:55 +0000] "POST /login HTTP/1.1" 502 11422 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.088
+203.0.113.24 - - [14/Dec/2026:12:24:27 +0000] "GET /images/logo.png HTTP/1.1" 302 7809 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.039
+10.10.0.3 - - [14/Dec/2026:14:40:58 +0000] "GET /robots.txt HTTP/1.1" 301 5858 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.074
+198.51.100.7 - - [14/Dec/2026:10:26:04 +0000] "GET /images/logo.png HTTP/1.1" 200 7566 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.076
+10.0.0.5 - - [14/Dec/2026:11:48:21 +0000] "GET /api/search?q=python HTTP/1.1" 403 4267 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.161
+172.16.0.12 - - [14/Dec/2026:12:32:23 +0000] "GET /about HTTP/1.1" 400 5255 "-" "curl/8.5.0" 0.110
+203.0.113.99 - - [14/Dec/2026:09:57:29 +0000] "GET /images/logo.png HTTP/1.1" 200 9757 "-" "curl/8.5.0" 0.090
+192.0.2.44 - - [14/Dec/2026:14:07:17 +0000] "POST /logout HTTP/1.1" 404 7910 "-" "curl/8.5.0" 0.067
+198.51.100.42 - - [14/Dec/2026:08:27:56 +0000] "GET / HTTP/1.1" 302 9543 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.127
+192.168.1.15 - - [14/Dec/2026:12:05:57 +0000] "POST /api/orders HTTP/1.1" 401 9208 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.147
+10.0.0.5 - - [14/Dec/2026:11:05:11 +0000] "GET /api/users HTTP/1.1" 502 9339 "-" "PostmanRuntime/7.43.0" 0.048
+192.168.1.10 - - [14/Dec/2026:09:14:50 +0000] "GET / HTTP/1.1" 200 11891 "-" "curl/8.5.0" 0.072
+203.0.113.24 - - [14/Dec/2026:09:16:20 +0000] "GET /admin HTTP/1.1" 401 5573 "-" "curl/8.5.0" 0.264
+192.0.2.44 - - [14/Dec/2026:13:24:15 +0000] "GET /robots.txt HTTP/1.1" 200 5711 "-" "curl/8.5.0" 0.113
+203.0.113.5 - - [14/Dec/2026:12:19:21 +0000] "GET /admin HTTP/1.1" 200 472 "-" "curl/8.5.0" 0.064
+192.0.2.44 - - [14/Dec/2026:14:36:07 +0000] "GET /products HTTP/1.1" 502 11472 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.172
+198.51.100.100 - - [14/Dec/2026:13:15:55 +0000] "GET /missing-page HTTP/1.1" 502 9663 "-" "PostmanRuntime/7.43.0" 0.105
+192.0.2.18 - - [14/Dec/2026:09:20:42 +0000] "GET /api/search?q=python HTTP/1.1" 302 11353 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.048
+198.51.100.7 - - [14/Dec/2026:10:51:19 +0000] "GET / HTTP/1.1" 400 7061 "-" "curl/8.5.0" 0.024
+203.0.113.99 - - [14/Dec/2026:12:17:33 +0000] "GET /missing-page HTTP/1.1" 403 1220 "-" "PostmanRuntime/7.43.0" 0.199
+198.51.100.42 - - [14/Dec/2026:12:46:58 +0000] "POST /checkout HTTP/1.1" 400 6373 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 4.236
+203.0.113.99 - - [14/Dec/2026:15:01:36 +0000] "GET /api/users HTTP/1.1" 404 11353 "-" "PostmanRuntime/7.43.0" 0.210
+172.16.0.12 - - [14/Dec/2026:10:32:22 +0000] "POST /login HTTP/1.1" 200 9343 "-" "curl/8.5.0" 0.275
+198.51.100.42 - - [14/Dec/2026:13:06:06 +0000] "GET /images/logo.png HTTP/1.1" 301 4680 "-" "PostmanRuntime/7.43.0" 0.056
+10.0.0.5 - - [14/Dec/2026:15:26:56 +0000] "POST /logout HTTP/1.1" 302 5854 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.074
+198.51.100.42 - - [14/Dec/2026:13:58:14 +0000] "POST /logout HTTP/1.1" 400 4401 "-" "PostmanRuntime/7.43.0" 0.171
+203.0.113.81 - - [14/Dec/2026:14:20:12 +0000] "POST /logout HTTP/1.1" 401 4650 "-" "PostmanRuntime/7.43.0" 0.030
+198.51.100.7 - - [14/Dec/2026:14:05:49 +0000] "POST /login HTTP/1.1" 200 8900 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.068
+10.0.0.5 - - [14/Dec/2026:12:17:59 +0000] "GET /api/users HTTP/1.1" 500 1847 "-" "PostmanRuntime/7.43.0" 0.148
+172.16.1.20 - - [14/Dec/2026:13:56:33 +0000] "GET /login HTTP/1.1" 302 7993 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.107
+198.51.100.42 - - [14/Dec/2026:08:32:18 +0000] "GET /products HTTP/1.1" 404 1665 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.145
+172.16.1.20 - - [14/Dec/2026:11:48:13 +0000] "POST /logout HTTP/1.1" 200 3080 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.020
+172.16.1.20 - - [14/Dec/2026:10:42:57 +0000] "GET / HTTP/1.1" 200 9505 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.796
+203.0.113.81 - - [14/Dec/2026:12:56:42 +0000] "GET /images/logo.png HTTP/1.1" 404 8790 "-" "PostmanRuntime/7.43.0" 0.097
+172.16.0.12 - - [14/Dec/2026:15:21:43 +0000] "GET /products HTTP/1.1" 200 2045 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.047
+203.0.113.5 - - [14/Dec/2026:14:42:17 +0000] "GET /login HTTP/1.1" 200 5723 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.279
+203.0.113.24 - - [14/Dec/2026:11:41:27 +0000] "GET /admin HTTP/1.1" 404 7207 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.113
+203.0.113.24 - - [14/Dec/2026:10:56:43 +0000] "GET /login HTTP/1.1" 400 4264 "-" "curl/8.5.0" 0.037
+192.0.2.18 - - [14/Dec/2026:10:44:54 +0000] "GET /products HTTP/1.1" 301 9743 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.220
+198.51.100.100 - - [14/Dec/2026:10:47:33 +0000] "GET /index.html HTTP/1.1" 400 2816 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.085
+203.0.113.5 - - [14/Dec/2026:10:41:07 +0000] "GET /index.html HTTP/1.1" 404 6221 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.136
+172.16.0.12 - - [14/Dec/2026:14:48:21 +0000] "GET /login HTTP/1.1" 400 10124 "-" "curl/8.5.0" 0.062
+192.0.2.18 - - [14/Dec/2026:14:02:41 +0000] "GET /about HTTP/1.1" 502 3778 "-" "PostmanRuntime/7.43.0" 0.341
+10.10.0.3 - - [14/Dec/2026:12:46:59 +0000] "GET /missing-page HTTP/1.1" 200 7519 "-" "PostmanRuntime/7.43.0" 0.118
+192.168.1.15 - - [14/Dec/2026:12:36:03 +0000] "GET / HTTP/1.1" 401 3512 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.125
+10.10.0.3 - - [14/Dec/2026:09:03:28 +0000] "GET /about HTTP/1.1" 400 11345 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.042
+172.16.1.20 - - [14/Dec/2026:15:21:39 +0000] "GET /about HTTP/1.1" 400 1111 "-" "curl/8.5.0" 0.097
+192.0.2.44 - - [14/Dec/2026:12:12:31 +0000] "GET / HTTP/1.1" 401 11222 "-" "curl/8.5.0" 0.508
+203.0.113.81 - - [14/Dec/2026:14:47:18 +0000] "GET /api/search?q=python HTTP/1.1" 200 3770 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.124
+203.0.113.5 - - [14/Dec/2026:08:32:54 +0000] "GET /index.html HTTP/1.1" 401 1330 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.392
+10.0.0.5 - - [14/Dec/2026:09:13:57 +0000] "GET /login HTTP/1.1" 502 10710 "-" "curl/8.5.0" 0.032
+10.0.0.5 - - [14/Dec/2026:14:01:25 +0000] "GET /index.html HTTP/1.1" 404 9035 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.094
+10.10.0.3 - - [14/Dec/2026:08:12:24 +0000] "GET / HTTP/1.1" 502 5088 "-" "curl/8.5.0" 0.092
+203.0.113.99 - - [14/Dec/2026:10:15:10 +0000] "POST /api/orders HTTP/1.1" 200 7746 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.083
+192.168.1.10 - - [14/Dec/2026:11:48:57 +0000] "GET /missing-page HTTP/1.1" 404 10274 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.174
+198.51.100.7 - - [14/Dec/2026:11:39:41 +0000] "GET /robots.txt HTTP/1.1" 200 7391 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.070
+203.0.113.24 - - [14/Dec/2026:10:07:53 +0000] "GET /about HTTP/1.1" 200 9638 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.060
+198.51.100.7 - - [14/Dec/2026:14:00:33 +0000] "GET /products HTTP/1.1" 200 8740 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.064
+203.0.113.99 - - [14/Dec/2026:09:35:38 +0000] "GET /admin HTTP/1.1" 500 10456 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.192
+198.51.100.42 - - [14/Dec/2026:11:28:09 +0000] "POST /checkout HTTP/1.1" 404 8792 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.072
+203.0.113.81 - - [14/Dec/2026:14:52:00 +0000] "POST /api/orders HTTP/1.1" 200 9013 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.087
+10.10.0.3 - - [14/Dec/2026:15:20:03 +0000] "GET /robots.txt HTTP/1.1" 200 7786 "-" "curl/8.5.0" 0.407
+203.0.113.99 - - [14/Dec/2026:11:32:07 +0000] "GET /about HTTP/1.1" 200 4178 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.067
+172.16.1.20 - - [14/Dec/2026:08:50:29 +0000] "GET /images/logo.png HTTP/1.1" 301 8975 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.162
+10.0.0.5 - - [14/Dec/2026:13:29:16 +0000] "POST /checkout HTTP/1.1" 403 847 "-" "PostmanRuntime/7.43.0" 0.208
+203.0.113.5 - - [14/Dec/2026:09:58:31 +0000] "POST /checkout HTTP/1.1" 401 8054 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.068
+203.0.113.5 - - [14/Dec/2026:10:12:29 +0000] "GET /missing-page HTTP/1.1" 400 11597 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.133
+203.0.113.99 - - [14/Dec/2026:10:34:35 +0000] "GET /api/users HTTP/1.1" 502 6436 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.097
+203.0.113.81 - - [14/Dec/2026:12:31:34 +0000] "GET /api/users HTTP/1.1" 401 7835 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.085
+198.51.100.42 - - [14/Dec/2026:08:24:58 +0000] "GET /api/users HTTP/1.1" 302 9416 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.167
+203.0.113.24 - - [14/Dec/2026:10:05:37 +0000] "POST /login HTTP/1.1" 301 6423 "-" "PostmanRuntime/7.43.0" 0.126
+198.51.100.100 - - [14/Dec/2026:10:20:32 +0000] "POST /checkout HTTP/1.1" 301 8205 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.109
+203.0.113.24 - - [14/Dec/2026:12:58:29 +0000] "GET /login HTTP/1.1" 500 8200 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.136
+10.10.0.3 - - [14/Dec/2026:14:57:25 +0000] "POST /checkout HTTP/1.1" 200 304 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.052
+192.168.1.15 - - [14/Dec/2026:08:04:59 +0000] "GET /robots.txt HTTP/1.1" 200 3783 "-" "PostmanRuntime/7.43.0" 0.112
+198.51.100.100 - - [14/Dec/2026:12:23:53 +0000] "POST /checkout HTTP/1.1" 403 11001 "-" "PostmanRuntime/7.43.0" 0.109
+10.0.0.5 - - [14/Dec/2026:12:49:07 +0000] "GET / HTTP/1.1" 200 4701 "-" "PostmanRuntime/7.43.0" 0.119
+10.10.0.3 - - [14/Dec/2026:11:55:09 +0000] "GET /robots.txt HTTP/1.1" 404 3137 "-" "PostmanRuntime/7.43.0" 0.061
+203.0.113.81 - - [14/Dec/2026:10:25:59 +0000] "GET /api/search?q=python HTTP/1.1" 301 6702 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.103
+203.0.113.81 - - [14/Dec/2026:13:57:01 +0000] "POST /checkout HTTP/1.1" 200 10847 "-" "curl/8.5.0" 0.164
+10.0.0.5 - - [14/Dec/2026:08:30:38 +0000] "GET /about HTTP/1.1" 400 10632 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.111
+192.0.2.44 - - [14/Dec/2026:12:48:26 +0000] "GET /api/search?q=python HTTP/1.1" 200 897 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.204
+192.168.1.10 - - [14/Dec/2026:14:13:47 +0000] "POST /logout HTTP/1.1" 200 4793 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.389
+203.0.113.24 - - [14/Dec/2026:08:08:33 +0000] "POST /logout HTTP/1.1" 301 3594 "-" "curl/8.5.0" 0.179
+172.16.1.20 - - [14/Dec/2026:09:28:43 +0000] "GET /index.html HTTP/1.1" 200 9439 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.025
+10.0.0.5 - - [14/Dec/2026:09:16:25 +0000] "GET /missing-page HTTP/1.1" 500 11493 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.205
+192.168.1.10 - - [14/Dec/2026:10:06:46 +0000] "GET /index.html HTTP/1.1" 302 1445 "-" "PostmanRuntime/7.43.0" 0.043
+10.0.0.5 - - [14/Dec/2026:08:16:10 +0000] "GET /missing-page HTTP/1.1" 301 10589 "-" "curl/8.5.0" 0.109
+10.0.0.5 - - [14/Dec/2026:13:19:57 +0000] "GET /login HTTP/1.1" 404 11024 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.054
+192.0.2.18 - - [14/Dec/2026:08:40:08 +0000] "POST /login HTTP/1.1" 500 1544 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.066
+203.0.113.5 - - [14/Dec/2026:11:16:59 +0000] "POST /api/orders HTTP/1.1" 301 1945 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.081
+203.0.113.24 - - [14/Dec/2026:11:55:22 +0000] "GET /index.html HTTP/1.1" 200 7553 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.130
+192.168.1.10 - - [14/Dec/2026:13:02:40 +0000] "GET /index.html HTTP/1.1" 301 1724 "-" "curl/8.5.0" 0.205
+192.168.1.10 - - [14/Dec/2026:11:31:47 +0000] "GET /products HTTP/1.1" 302 1587 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.223
+192.0.2.44 - - [14/Dec/2026:14:14:16 +0000] "GET /about HTTP/1.1" 200 6437 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.060
+172.16.0.12 - - [14/Dec/2026:09:31:19 +0000] "GET /login HTTP/1.1" 200 7321 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.071
+198.51.100.42 - - [14/Dec/2026:14:33:42 +0000] "GET /products HTTP/1.1" 200 10440 "-" "curl/8.5.0" 0.109
+192.168.1.15 - - [14/Dec/2026:08:03:41 +0000] "GET /login HTTP/1.1" 200 6683 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.060
+172.16.0.12 - - [14/Dec/2026:15:25:21 +0000] "GET /api/users HTTP/1.1" 302 10866 "-" "curl/8.5.0" 0.061
+198.51.100.42 - - [14/Dec/2026:14:19:32 +0000] "GET /products HTTP/1.1" 500 10569 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.108
+198.51.100.42 - - [14/Dec/2026:15:25:54 +0000] "POST /api/orders HTTP/1.1" 200 6637 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.017
+203.0.113.5 - - [14/Dec/2026:09:54:29 +0000] "GET /images/logo.png HTTP/1.1" 500 7383 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.382
+198.51.100.100 - - [14/Dec/2026:10:17:59 +0000] "GET /products HTTP/1.1" 200 10991 "-" "curl/8.5.0" 0.049
+192.168.1.15 - - [14/Dec/2026:12:21:43 +0000] "GET /images/logo.png HTTP/1.1" 403 9739 "-" "curl/8.5.0" 0.084
+203.0.113.99 - - [14/Dec/2026:11:16:21 +0000] "GET / HTTP/1.1" 502 11695 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.358
+192.168.1.15 - - [14/Dec/2026:13:59:08 +0000] "GET /missing-page HTTP/1.1" 200 11090 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.063
+192.0.2.44 - - [14/Dec/2026:13:53:12 +0000] "POST /checkout HTTP/1.1" 404 6747 "-" "curl/8.5.0" 0.289
+192.168.1.15 - - [14/Dec/2026:10:21:18 +0000] "GET / HTTP/1.1" 200 3837 "-" "PostmanRuntime/7.43.0" 0.114
+203.0.113.5 - - [14/Dec/2026:12:03:27 +0000] "GET /admin HTTP/1.1" 200 6329 "-" "PostmanRuntime/7.43.0" 0.057
+203.0.113.5 - - [14/Dec/2026:11:08:23 +0000] "GET /about HTTP/1.1" 200 602 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.107
+192.168.1.15 - - [14/Dec/2026:09:17:22 +0000] "GET /api/search?q=python HTTP/1.1" 500 5907 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.069
+203.0.113.99 - - [14/Dec/2026:12:20:02 +0000] "GET /images/logo.png HTTP/1.1" 301 1799 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.084
+192.168.1.15 - - [14/Dec/2026:15:22:28 +0000] "GET /products HTTP/1.1" 200 11845 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.208
+172.16.1.20 - - [14/Dec/2026:12:41:48 +0000] "GET /robots.txt HTTP/1.1" 200 3058 "-" "curl/8.5.0" 0.123
+172.16.0.12 - - [14/Dec/2026:11:41:12 +0000] "POST /login HTTP/1.1" 502 10517 "-" "curl/8.5.0" 0.033
+10.0.0.5 - - [14/Dec/2026:13:35:23 +0000] "GET / HTTP/1.1" 500 3432 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.098
+203.0.113.5 - - [14/Dec/2026:10:32:00 +0000] "POST /login HTTP/1.1" 200 11730 "-" "curl/8.5.0" 0.059
+192.168.1.15 - - [14/Dec/2026:15:51:06 +0000] "GET /products HTTP/1.1" 404 8219 "-" "PostmanRuntime/7.43.0" 0.123
+10.0.0.5 - - [14/Dec/2026:13:20:34 +0000] "GET /admin HTTP/1.1" 302 2071 "-" "PostmanRuntime/7.43.0" 0.029
+203.0.113.24 - - [14/Dec/2026:14:25:33 +0000] "GET /api/search?q=python HTTP/1.1" 404 5073 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.450
+198.51.100.42 - - [14/Dec/2026:10:46:46 +0000] "GET /index.html HTTP/1.1" 200 2116 "-" "PostmanRuntime/7.43.0" 0.027
+10.0.0.5 - - [14/Dec/2026:09:15:17 +0000] "POST /api/orders HTTP/1.1" 403 9617 "-" "PostmanRuntime/7.43.0" 0.091
+203.0.113.5 - - [14/Dec/2026:09:34:36 +0000] "POST /logout HTTP/1.1" 404 9291 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.058
+198.51.100.42 - - [14/Dec/2026:13:38:16 +0000] "GET /api/search?q=python HTTP/1.1" 400 1078 "-" "curl/8.5.0" 0.108
+203.0.113.99 - - [14/Dec/2026:12:30:19 +0000] "GET /about HTTP/1.1" 404 6903 "-" "curl/8.5.0" 0.171
+172.16.0.12 - - [14/Dec/2026:13:08:46 +0000] "GET /login HTTP/1.1" 200 705 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.187
+203.0.113.81 - - [14/Dec/2026:10:37:39 +0000] "POST /login HTTP/1.1" 401 2955 "-" "curl/8.5.0" 0.269
+203.0.113.99 - - [14/Dec/2026:13:12:46 +0000] "GET /about HTTP/1.1" 200 2071 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.055
+203.0.113.99 - - [14/Dec/2026:08:22:43 +0000] "GET /api/search?q=python HTTP/1.1" 502 11979 "-" "curl/8.5.0" 0.100
+192.168.1.15 - - [14/Dec/2026:14:50:20 +0000] "GET /robots.txt HTTP/1.1" 404 4255 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.100
+172.16.0.12 - - [14/Dec/2026:15:03:35 +0000] "GET /api/search?q=python HTTP/1.1" 200 4082 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.024
+10.10.0.3 - - [14/Dec/2026:13:45:34 +0000] "GET /robots.txt HTTP/1.1" 403 7215 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.065
+10.10.0.3 - - [14/Dec/2026:08:32:25 +0000] "POST /login HTTP/1.1" 502 9540 "-" "PostmanRuntime/7.43.0" 0.083
+203.0.113.24 - - [14/Dec/2026:10:39:49 +0000] "GET /api/users HTTP/1.1" 500 4940 "-" "PostmanRuntime/7.43.0" 0.902
+172.16.1.20 - - [14/Dec/2026:09:14:02 +0000] "POST /checkout HTTP/1.1" 200 6943 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.197
+198.51.100.7 - - [14/Dec/2026:10:55:54 +0000] "GET /login HTTP/1.1" 500 4255 "-" "curl/8.5.0" 0.336
+203.0.113.24 - - [14/Dec/2026:10:26:45 +0000] "GET /admin HTTP/1.1" 404 10486 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.089
+10.0.0.5 - - [14/Dec/2026:10:31:56 +0000] "GET /about HTTP/1.1" 500 11582 "-" "curl/8.5.0" 0.286
+198.51.100.42 - - [14/Dec/2026:15:54:32 +0000] "GET /admin HTTP/1.1" 200 1726 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.199
+10.10.0.3 - - [14/Dec/2026:12:51:52 +0000] "GET /index.html HTTP/1.1" 502 6716 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.056
+172.16.0.12 - - [14/Dec/2026:15:32:23 +0000] "GET /products HTTP/1.1" 301 4846 "-" "PostmanRuntime/7.43.0" 0.065
+10.10.0.3 - - [14/Dec/2026:11:07:43 +0000] "GET /images/logo.png HTTP/1.1" 502 11382 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.320
+192.168.1.15 - - [14/Dec/2026:12:01:00 +0000] "POST /logout HTTP/1.1" 200 7679 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.030
+172.16.1.20 - - [14/Dec/2026:09:26:49 +0000] "POST /checkout HTTP/1.1" 200 4689 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.046
+198.51.100.42 - - [14/Dec/2026:09:30:23 +0000] "POST /checkout HTTP/1.1" 404 1048 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.090
+10.0.0.5 - - [14/Dec/2026:14:24:18 +0000] "POST /checkout HTTP/1.1" 200 1759 "-" "curl/8.5.0" 0.058
+192.168.1.10 - - [14/Dec/2026:11:07:38 +0000] "GET / HTTP/1.1" 500 2175 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.353
+172.16.0.12 - - [14/Dec/2026:11:29:12 +0000] "GET /index.html HTTP/1.1" 200 1663 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.158
+198.51.100.42 - - [14/Dec/2026:09:14:53 +0000] "POST /logout HTTP/1.1" 200 6470 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.507
+198.51.100.100 - - [14/Dec/2026:08:37:21 +0000] "POST /checkout HTTP/1.1" 200 8891 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.138
+172.16.0.12 - - [14/Dec/2026:09:56:21 +0000] "GET /api/users HTTP/1.1" 500 10490 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.147
+192.168.1.15 - - [14/Dec/2026:09:16:27 +0000] "POST /logout HTTP/1.1" 200 2217 "-" "curl/8.5.0" 0.135
+198.51.100.42 - - [14/Dec/2026:10:15:19 +0000] "GET /missing-page HTTP/1.1" 200 4737 "-" "PostmanRuntime/7.43.0" 0.144
+192.0.2.44 - - [14/Dec/2026:10:35:36 +0000] "GET /robots.txt HTTP/1.1" 403 11512 "-" "PostmanRuntime/7.43.0" 0.212
+203.0.113.99 - - [14/Dec/2026:11:33:56 +0000] "POST /login HTTP/1.1" 500 5042 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.280
+172.16.0.12 - - [14/Dec/2026:10:11:39 +0000] "POST /api/orders HTTP/1.1" 200 8385 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.136
+198.51.100.42 - - [14/Dec/2026:09:12:04 +0000] "POST /logout HTTP/1.1" 301 6537 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.349
+203.0.113.99 - - [14/Dec/2026:14:56:33 +0000] "POST /checkout HTTP/1.1" 200 7917 "-" "curl/8.5.0" 3.003
+10.0.0.5 - - [14/Dec/2026:08:45:00 +0000] "GET /robots.txt HTTP/1.1" 302 10694 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.126
+192.168.1.15 - - [14/Dec/2026:12:39:14 +0000] "GET /products HTTP/1.1" 200 3529 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.062
+203.0.113.81 - - [14/Dec/2026:14:38:39 +0000] "GET /robots.txt HTTP/1.1" 302 4109 "-" "PostmanRuntime/7.43.0" 0.094
+192.168.1.10 - - [14/Dec/2026:14:45:03 +0000] "GET /products HTTP/1.1" 404 10981 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.161
+203.0.113.5 - - [14/Dec/2026:12:31:06 +0000] "GET / HTTP/1.1" 200 5880 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.128
+203.0.113.24 - - [14/Dec/2026:14:49:28 +0000] "GET /api/users HTTP/1.1" 200 4603 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.159
+198.51.100.42 - - [14/Dec/2026:10:28:32 +0000] "GET /missing-page HTTP/1.1" 302 8782 "-" "curl/8.5.0" 0.124
+203.0.113.99 - - [14/Dec/2026:12:32:51 +0000] "GET /api/users HTTP/1.1" 200 9487 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.064
+172.16.1.20 - - [14/Dec/2026:14:34:44 +0000] "GET /admin HTTP/1.1" 404 2089 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.052
+10.10.0.3 - - [14/Dec/2026:10:13:33 +0000] "GET /api/search?q=python HTTP/1.1" 200 953 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.104
+203.0.113.24 - - [14/Dec/2026:13:01:56 +0000] "POST /logout HTTP/1.1" 200 11898 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.196
+198.51.100.7 - - [14/Dec/2026:10:54:43 +0000] "POST /api/orders HTTP/1.1" 500 4644 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.315
+203.0.113.99 - - [14/Dec/2026:09:37:56 +0000] "POST /checkout HTTP/1.1" 200 3856 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.104
+198.51.100.42 - - [14/Dec/2026:12:09:26 +0000] "GET /index.html HTTP/1.1" 401 330 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.086
+203.0.113.5 - - [14/Dec/2026:12:13:21 +0000] "GET /admin HTTP/1.1" 200 6233 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.142
+203.0.113.5 - - [14/Dec/2026:14:55:19 +0000] "POST /logout HTTP/1.1" 401 4216 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.204
+198.51.100.42 - - [14/Dec/2026:13:58:58 +0000] "GET / HTTP/1.1" 502 6364 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.641
+198.51.100.7 - - [14/Dec/2026:11:49:16 +0000] "GET /about HTTP/1.1" 200 8261 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.056
+172.16.1.20 - - [14/Dec/2026:11:45:35 +0000] "POST /login HTTP/1.1" 401 11682 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.302
+192.0.2.44 - - [14/Dec/2026:09:12:54 +0000] "GET /index.html HTTP/1.1" 401 10640 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.131
+198.51.100.7 - - [14/Dec/2026:15:44:42 +0000] "GET /products HTTP/1.1" 200 5361 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.290
+198.51.100.42 - - [14/Dec/2026:10:07:34 +0000] "GET /images/logo.png HTTP/1.1" 200 1423 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.168
+203.0.113.24 - - [14/Dec/2026:10:51:30 +0000] "GET /images/logo.png HTTP/1.1" 400 6860 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.049
+172.16.0.12 - - [14/Dec/2026:10:24:43 +0000] "GET /products HTTP/1.1" 400 2164 "-" "PostmanRuntime/7.43.0" 0.045
+192.168.1.10 - - [14/Dec/2026:09:21:00 +0000] "POST /login HTTP/1.1" 301 1694 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.095
+203.0.113.81 - - [14/Dec/2026:08:16:58 +0000] "GET /api/search?q=python HTTP/1.1" 200 6825 "-" "PostmanRuntime/7.43.0" 0.332
+198.51.100.7 - - [14/Dec/2026:08:55:39 +0000] "GET /index.html HTTP/1.1" 400 2490 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.182
+10.10.0.3 - - [14/Dec/2026:14:14:48 +0000] "POST /api/orders HTTP/1.1" 301 10526 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.464
+192.168.1.10 - - [14/Dec/2026:13:52:47 +0000] "GET /index.html HTTP/1.1" 200 7465 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.177
+192.168.1.15 - - [14/Dec/2026:08:27:39 +0000] "GET / HTTP/1.1" 400 2952 "-" "curl/8.5.0" 0.309
+172.16.0.12 - - [14/Dec/2026:14:13:07 +0000] "GET / HTTP/1.1" 302 7190 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.063
+203.0.113.81 - - [14/Dec/2026:09:21:10 +0000] "GET /products HTTP/1.1" 400 767 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.167
+172.16.0.12 - - [14/Dec/2026:12:21:36 +0000] "POST /api/orders HTTP/1.1" 401 1199 "-" "curl/8.5.0" 0.044
+198.51.100.7 - - [14/Dec/2026:12:47:09 +0000] "POST /checkout HTTP/1.1" 502 4282 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.274
+10.0.0.5 - - [14/Dec/2026:11:16:07 +0000] "GET /missing-page HTTP/1.1" 500 8059 "-" "PostmanRuntime/7.43.0" 0.125
+203.0.113.99 - - [14/Dec/2026:10:27:41 +0000] "GET /api/users HTTP/1.1" 302 3146 "-" "curl/8.5.0" 0.023
+203.0.113.99 - - [14/Dec/2026:13:18:56 +0000] "GET /api/users HTTP/1.1" 502 4013 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.149
+192.0.2.18 - - [14/Dec/2026:15:42:18 +0000] "POST /login HTTP/1.1" 403 6563 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.032
+203.0.113.24 - - [14/Dec/2026:10:53:40 +0000] "POST /login HTTP/1.1" 403 11629 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.069
+192.0.2.44 - - [14/Dec/2026:13:07:31 +0000] "GET /admin HTTP/1.1" 200 3284 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.454
+172.16.0.12 - - [14/Dec/2026:08:30:40 +0000] "GET / HTTP/1.1" 200 4011 "-" "curl/8.5.0" 0.128
+192.168.1.10 - - [14/Dec/2026:09:50:01 +0000] "GET /api/users HTTP/1.1" 403 2337 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.085
+192.168.1.10 - - [14/Dec/2026:13:20:22 +0000] "GET / HTTP/1.1" 200 11745 "-" "curl/8.5.0" 0.304
+192.0.2.44 - - [14/Dec/2026:10:44:48 +0000] "GET /index.html HTTP/1.1" 301 5485 "-" "curl/8.5.0" 0.061
+192.0.2.18 - - [14/Dec/2026:13:54:32 +0000] "POST /checkout HTTP/1.1" 400 5398 "-" "PostmanRuntime/7.43.0" 0.184
+10.10.0.3 - - [14/Dec/2026:10:47:33 +0000] "GET /login HTTP/1.1" 302 11480 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.079
+203.0.113.5 - - [14/Dec/2026:15:44:37 +0000] "GET /admin HTTP/1.1" 302 9497 "-" "curl/8.5.0" 0.046
+203.0.113.24 - - [14/Dec/2026:08:42:29 +0000] "GET /api/users HTTP/1.1" 500 4099 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.081
+10.10.0.3 - - [14/Dec/2026:13:49:02 +0000] "GET /robots.txt HTTP/1.1" 404 5700 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.100
+203.0.113.5 - - [14/Dec/2026:10:20:10 +0000] "GET /index.html HTTP/1.1" 301 1970 "-" "curl/8.5.0" 0.152
+203.0.113.5 - - [14/Dec/2026:11:46:06 +0000] "POST /api/orders HTTP/1.1" 200 8278 "-" "curl/8.5.0" 0.248
+192.168.1.15 - - [14/Dec/2026:15:10:45 +0000] "GET /api/search?q=python HTTP/1.1" 400 9670 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.215
+172.16.0.12 - - [14/Dec/2026:15:41:53 +0000] "GET /index.html HTTP/1.1" 502 747 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.073
+192.168.1.15 - - [14/Dec/2026:11:25:03 +0000] "GET /api/users HTTP/1.1" 200 2836 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.224
+198.51.100.42 - - [14/Dec/2026:12:23:38 +0000] "GET /admin HTTP/1.1" 403 11742 "-" "PostmanRuntime/7.43.0" 0.067
+203.0.113.5 - - [14/Dec/2026:12:54:58 +0000] "POST /logout HTTP/1.1" 500 4546 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.152
+192.168.1.10 - - [14/Dec/2026:13:00:11 +0000] "POST /api/orders HTTP/1.1" 403 8243 "-" "curl/8.5.0" 0.053
+192.168.1.15 - - [14/Dec/2026:13:41:22 +0000] "GET /products HTTP/1.1" 404 10033 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.108
+203.0.113.24 - - [14/Dec/2026:08:44:44 +0000] "POST /checkout HTTP/1.1" 200 7958 "-" "curl/8.5.0" 0.219
+172.16.0.12 - - [14/Dec/2026:10:24:43 +0000] "GET /images/logo.png HTTP/1.1" 404 1693 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.152
+172.16.1.20 - - [14/Dec/2026:09:41:53 +0000] "POST /api/orders HTTP/1.1" 301 7503 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.036
+198.51.100.7 - - [14/Dec/2026:13:08:09 +0000] "GET /api/search?q=python HTTP/1.1" 200 1209 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.023
+192.168.1.15 - - [14/Dec/2026:15:21:22 +0000] "POST /checkout HTTP/1.1" 301 9071 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.068
+203.0.113.99 - - [14/Dec/2026:15:26:57 +0000] "GET / HTTP/1.1" 302 8761 "-" "curl/8.5.0" 0.087
+192.0.2.44 - - [14/Dec/2026:12:20:06 +0000] "POST /logout HTTP/1.1" 200 5096 "-" "PostmanRuntime/7.43.0" 0.200
+192.0.2.18 - - [14/Dec/2026:13:38:45 +0000] "GET /admin HTTP/1.1" 404 2615 "-" "curl/8.5.0" 0.046
+198.51.100.7 - - [14/Dec/2026:09:20:45 +0000] "GET /api/search?q=python HTTP/1.1" 404 9949 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.086
+10.10.0.3 - - [14/Dec/2026:12:10:12 +0000] "GET /products HTTP/1.1" 401 402 "-" "PostmanRuntime/7.43.0" 0.315
+192.0.2.18 - - [14/Dec/2026:11:46:20 +0000] "POST /api/orders HTTP/1.1" 200 2651 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.034
+172.16.1.20 - - [14/Dec/2026:15:05:44 +0000] "GET /index.html HTTP/1.1" 403 1854 "-" "PostmanRuntime/7.43.0" 0.043
+192.0.2.44 - - [14/Dec/2026:09:34:02 +0000] "GET /images/logo.png HTTP/1.1" 200 4712 "-" "curl/8.5.0" 0.078
+192.168.1.10 - - [14/Dec/2026:14:17:06 +0000] "POST /api/orders HTTP/1.1" 301 4092 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.034
+172.16.1.20 - - [14/Dec/2026:11:04:31 +0000] "GET /api/users HTTP/1.1" 200 5165 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.021
+10.10.0.3 - - [14/Dec/2026:10:44:06 +0000] "POST /login HTTP/1.1" 200 7459 "-" "curl/8.5.0" 0.193
+192.0.2.44 - - [14/Dec/2026:09:42:38 +0000] "POST /checkout HTTP/1.1" 200 7437 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.438
+10.10.0.3 - - [14/Dec/2026:15:12:15 +0000] "GET / HTTP/1.1" 401 2804 "-" "PostmanRuntime/7.43.0" 0.061
+172.16.1.20 - - [14/Dec/2026:09:34:53 +0000] "GET /admin HTTP/1.1" 200 3358 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.211
+198.51.100.7 - - [14/Dec/2026:08:27:36 +0000] "GET / HTTP/1.1" 400 6104 "-" "curl/8.5.0" 0.163
+203.0.113.99 - - [14/Dec/2026:09:07:39 +0000] "POST /api/orders HTTP/1.1" 404 11360 "-" "PostmanRuntime/7.43.0" 0.040
+172.16.0.12 - - [14/Dec/2026:13:20:30 +0000] "GET /login HTTP/1.1" 400 9233 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.087
+203.0.113.5 - - [14/Dec/2026:08:49:21 +0000] "GET /api/search?q=python HTTP/1.1" 500 4870 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.067
+198.51.100.100 - - [14/Dec/2026:13:55:51 +0000] "POST /login HTTP/1.1" 200 6909 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.127
+172.16.0.12 - - [14/Dec/2026:13:53:33 +0000] "POST /logout HTTP/1.1" 200 3037 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.127
+192.0.2.44 - - [14/Dec/2026:14:29:15 +0000] "GET /missing-page HTTP/1.1" 200 11822 "-" "curl/8.5.0" 0.156
+10.10.0.3 - - [14/Dec/2026:10:17:37 +0000] "GET /api/users HTTP/1.1" 400 3775 "-" "PostmanRuntime/7.43.0" 0.096
+10.0.0.5 - - [14/Dec/2026:08:04:00 +0000] "GET /admin HTTP/1.1" 200 8580 "-" "PostmanRuntime/7.43.0" 0.320
+192.0.2.44 - - [14/Dec/2026:14:13:46 +0000] "GET /products HTTP/1.1" 200 1971 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.107
+198.51.100.100 - - [14/Dec/2026:10:22:37 +0000] "GET /api/users HTTP/1.1" 200 10949 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.080
+172.16.1.20 - - [14/Dec/2026:15:48:12 +0000] "GET / HTTP/1.1" 502 10030 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.091
+203.0.113.5 - - [14/Dec/2026:12:31:37 +0000] "GET / HTTP/1.1" 404 5043 "-" "curl/8.5.0" 0.063
+203.0.113.5 - - [14/Dec/2026:14:26:42 +0000] "GET / HTTP/1.1" 403 9572 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.214
+198.51.100.100 - - [14/Dec/2026:15:08:39 +0000] "GET /about HTTP/1.1" 404 7994 "-" "PostmanRuntime/7.43.0" 0.118
+203.0.113.24 - - [14/Dec/2026:12:17:06 +0000] "GET /products HTTP/1.1" 200 2296 "-" "PostmanRuntime/7.43.0" 0.369
+192.0.2.18 - - [14/Dec/2026:14:11:12 +0000] "POST /logout HTTP/1.1" 200 5699 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.146
+203.0.113.5 - - [14/Dec/2026:11:49:38 +0000] "GET /api/search?q=python HTTP/1.1" 200 5628 "-" "curl/8.5.0" 0.072
+10.10.0.3 - - [14/Dec/2026:08:29:18 +0000] "GET /index.html HTTP/1.1" 400 10593 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.869
+172.16.0.12 - - [14/Dec/2026:12:33:19 +0000] "POST /logout HTTP/1.1" 200 2163 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.250
+10.0.0.5 - - [14/Dec/2026:09:15:01 +0000] "GET / HTTP/1.1" 200 3481 "-" "curl/8.5.0" 0.084
+203.0.113.81 - - [14/Dec/2026:15:02:27 +0000] "POST /login HTTP/1.1" 502 2962 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.125
+203.0.113.24 - - [14/Dec/2026:13:45:58 +0000] "GET /admin HTTP/1.1" 302 7235 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.094
+203.0.113.5 - - [14/Dec/2026:10:55:58 +0000] "GET /api/users HTTP/1.1" 200 8900 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.030
+198.51.100.7 - - [14/Dec/2026:10:50:26 +0000] "GET /robots.txt HTTP/1.1" 301 2312 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.037
+203.0.113.24 - - [14/Dec/2026:10:42:51 +0000] "GET /index.html HTTP/1.1" 200 4964 "-" "PostmanRuntime/7.43.0" 0.098
+198.51.100.42 - - [14/Dec/2026:09:13:04 +0000] "POST /api/orders HTTP/1.1" 404 5815 "-" "curl/8.5.0" 0.167
+192.168.1.10 - - [14/Dec/2026:14:37:07 +0000] "POST /login HTTP/1.1" 200 2349 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.112
+10.0.0.5 - - [14/Dec/2026:10:19:41 +0000] "POST /logout HTTP/1.1" 404 8961 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.168
+198.51.100.100 - - [14/Dec/2026:15:36:37 +0000] "GET /index.html HTTP/1.1" 404 523 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.102
+172.16.0.12 - - [14/Dec/2026:09:52:13 +0000] "GET /robots.txt HTTP/1.1" 200 11590 "-" "PostmanRuntime/7.43.0" 0.098
+203.0.113.81 - - [14/Dec/2026:14:22:41 +0000] "GET /admin HTTP/1.1" 403 2447 "-" "PostmanRuntime/7.43.0" 0.037
+203.0.113.5 - - [14/Dec/2026:10:34:23 +0000] "GET /admin HTTP/1.1" 200 2067 "-" "PostmanRuntime/7.43.0" 0.241
+198.51.100.7 - - [14/Dec/2026:15:34:06 +0000] "GET /missing-page HTTP/1.1" 200 8771 "-" "curl/8.5.0" 0.305
+203.0.113.81 - - [14/Dec/2026:12:59:21 +0000] "GET /login HTTP/1.1" 200 8332 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.107
+198.51.100.100 - - [14/Dec/2026:15:36:08 +0000] "GET /index.html HTTP/1.1" 200 9606 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.146
+192.0.2.18 - - [14/Dec/2026:14:35:09 +0000] "GET /about HTTP/1.1" 200 1859 "-" "curl/8.5.0" 0.528
+203.0.113.81 - - [14/Dec/2026:08:27:21 +0000] "GET /products HTTP/1.1" 400 1835 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.236
+10.0.0.5 - - [14/Dec/2026:08:51:52 +0000] "GET /robots.txt HTTP/1.1" 200 951 "-" "curl/8.5.0" 0.150
+192.0.2.44 - - [14/Dec/2026:08:50:45 +0000] "GET /products HTTP/1.1" 500 6305 "-" "curl/8.5.0" 0.188
+10.0.0.5 - - [14/Dec/2026:15:36:24 +0000] "GET /images/logo.png HTTP/1.1" 200 6519 "-" "curl/8.5.0" 0.183
+198.51.100.100 - - [14/Dec/2026:09:31:05 +0000] "POST /logout HTTP/1.1" 502 2052 "-" "curl/8.5.0" 0.105
+203.0.113.24 - - [14/Dec/2026:15:05:31 +0000] "GET /admin HTTP/1.1" 302 6075 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.337
+172.16.0.12 - - [14/Dec/2026:09:01:40 +0000] "POST /logout HTTP/1.1" 400 6938 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.102
+192.168.1.10 - - [14/Dec/2026:12:46:37 +0000] "GET /robots.txt HTTP/1.1" 404 9647 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.165
+203.0.113.99 - - [14/Dec/2026:14:22:36 +0000] "GET /about HTTP/1.1" 500 10329 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.021
+172.16.0.12 - - [14/Dec/2026:14:09:20 +0000] "GET /api/users HTTP/1.1" 404 10708 "-" "PostmanRuntime/7.43.0" 0.042
+172.16.1.20 - - [14/Dec/2026:08:06:21 +0000] "GET /admin HTTP/1.1" 200 10741 "-" "curl/8.5.0" 0.370
+10.10.0.3 - - [14/Dec/2026:08:40:53 +0000] "GET /images/logo.png HTTP/1.1" 200 8255 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.077
+192.168.1.10 - - [14/Dec/2026:13:00:38 +0000] "GET /about HTTP/1.1" 200 10740 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.045
+172.16.0.12 - - [14/Dec/2026:13:12:57 +0000] "GET /images/logo.png HTTP/1.1" 502 7541 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.036
+192.168.1.15 - - [14/Dec/2026:13:56:49 +0000] "GET /images/logo.png HTTP/1.1" 500 491 "-" "PostmanRuntime/7.43.0" 0.044
+203.0.113.99 - - [14/Dec/2026:15:12:25 +0000] "GET / HTTP/1.1" 200 10099 "-" "curl/8.5.0" 0.377
+198.51.100.42 - - [14/Dec/2026:15:25:57 +0000] "GET /api/users HTTP/1.1" 200 3852 "-" "PostmanRuntime/7.43.0" 0.225
+192.0.2.44 - - [14/Dec/2026:13:58:54 +0000] "GET /images/logo.png HTTP/1.1" 500 6152 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.155
+192.168.1.10 - - [14/Dec/2026:15:33:13 +0000] "GET /api/users HTTP/1.1" 301 10581 "-" "PostmanRuntime/7.43.0" 0.273
+198.51.100.42 - - [14/Dec/2026:08:25:00 +0000] "GET /robots.txt HTTP/1.1" 200 2889 "-" "curl/8.5.0" 0.105
+192.168.1.15 - - [14/Dec/2026:09:46:59 +0000] "GET /products HTTP/1.1" 403 3272 "-" "curl/8.5.0" 0.058
+192.168.1.10 - - [14/Dec/2026:15:37:22 +0000] "POST /logout HTTP/1.1" 404 11212 "-" "curl/8.5.0" 0.189
+172.16.0.12 - - [14/Dec/2026:12:35:21 +0000] "POST /checkout HTTP/1.1" 403 2405 "-" "PostmanRuntime/7.43.0" 2.798
+172.16.0.12 - - [14/Dec/2026:15:06:34 +0000] "POST /logout HTTP/1.1" 401 3103 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.152
+192.168.1.15 - - [14/Dec/2026:13:27:58 +0000] "POST /api/orders HTTP/1.1" 404 10131 "-" "curl/8.5.0" 0.320
+10.0.0.5 - - [14/Dec/2026:14:56:21 +0000] "GET /admin HTTP/1.1" 500 4267 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.361
+203.0.113.24 - - [14/Dec/2026:14:22:18 +0000] "POST /api/orders HTTP/1.1" 403 8593 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.044
+203.0.113.5 - - [14/Dec/2026:13:45:28 +0000] "GET /robots.txt HTTP/1.1" 401 3760 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.037
+198.51.100.100 - - [14/Dec/2026:09:12:27 +0000] "GET /api/users HTTP/1.1" 404 11839 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.113
+203.0.113.5 - - [14/Dec/2026:11:12:22 +0000] "GET /index.html HTTP/1.1" 502 9412 "-" "curl/8.5.0" 0.104
+198.51.100.100 - - [14/Dec/2026:10:36:09 +0000] "GET /robots.txt HTTP/1.1" 401 7120 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.269
+10.0.0.5 - - [14/Dec/2026:14:06:02 +0000] "GET /login HTTP/1.1" 200 1127 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.021
+203.0.113.81 - - [14/Dec/2026:09:19:58 +0000] "POST /checkout HTTP/1.1" 200 1216 "-" "PostmanRuntime/7.43.0" 0.161
+192.168.1.10 - - [14/Dec/2026:08:55:58 +0000] "GET /api/users HTTP/1.1" 400 10294 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.124
+203.0.113.5 - - [14/Dec/2026:11:28:23 +0000] "POST /checkout HTTP/1.1" 200 6549 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.065
+203.0.113.99 - - [14/Dec/2026:14:46:08 +0000] "GET / HTTP/1.1" 200 4317 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.269
+172.16.1.20 - - [14/Dec/2026:14:27:30 +0000] "POST /checkout HTTP/1.1" 500 10810 "-" "PostmanRuntime/7.43.0" 0.071
+198.51.100.7 - - [14/Dec/2026:09:45:40 +0000] "GET /missing-page HTTP/1.1" 500 5019 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.160
+10.0.0.5 - - [14/Dec/2026:10:24:18 +0000] "GET /products HTTP/1.1" 401 2331 "-" "PostmanRuntime/7.43.0" 0.477
+10.10.0.3 - - [14/Dec/2026:12:27:54 +0000] "POST /checkout HTTP/1.1" 200 9582 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.119
+203.0.113.99 - - [14/Dec/2026:12:44:19 +0000] "POST /login HTTP/1.1" 200 1317 "-" "PostmanRuntime/7.43.0" 0.177
+203.0.113.99 - - [14/Dec/2026:11:10:49 +0000] "POST /api/orders HTTP/1.1" 200 3824 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.529
+198.51.100.42 - - [14/Dec/2026:14:51:03 +0000] "GET /products HTTP/1.1" 200 10329 "-" "PostmanRuntime/7.43.0" 0.051
+172.16.1.20 - - [14/Dec/2026:08:21:46 +0000] "GET /admin HTTP/1.1" 200 11382 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.261
+10.0.0.5 - - [14/Dec/2026:14:35:23 +0000] "GET /products HTTP/1.1" 401 4833 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.029
+203.0.113.99 - - [14/Dec/2026:12:03:20 +0000] "GET /missing-page HTTP/1.1" 401 8175 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.047
+203.0.113.24 - - [14/Dec/2026:12:51:12 +0000] "GET /missing-page HTTP/1.1" 401 320 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.138
+10.10.0.3 - - [14/Dec/2026:15:36:23 +0000] "POST /checkout HTTP/1.1" 302 1902 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.068
+203.0.113.5 - - [14/Dec/2026:08:12:58 +0000] "POST /checkout HTTP/1.1" 200 7723 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.151
+192.168.1.10 - - [14/Dec/2026:10:17:34 +0000] "GET /login HTTP/1.1" 502 9343 "-" "curl/8.5.0" 0.287
+198.51.100.100 - - [14/Dec/2026:10:52:47 +0000] "POST /api/orders HTTP/1.1" 302 476 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.093
+198.51.100.100 - - [14/Dec/2026:08:34:32 +0000] "GET /robots.txt HTTP/1.1" 403 9794 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.075
+192.0.2.18 - - [14/Dec/2026:13:31:15 +0000] "POST /checkout HTTP/1.1" 200 1617 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.044
+172.16.0.12 - - [14/Dec/2026:10:00:04 +0000] "GET /login HTTP/1.1" 401 2434 "-" "PostmanRuntime/7.43.0" 0.586
+203.0.113.81 - - [14/Dec/2026:10:42:46 +0000] "POST /checkout HTTP/1.1" 200 11296 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.464
+203.0.113.99 - - [14/Dec/2026:09:17:12 +0000] "GET /api/search?q=python HTTP/1.1" 401 2219 "-" "curl/8.5.0" 0.025
+203.0.113.99 - - [14/Dec/2026:10:46:24 +0000] "GET /about HTTP/1.1" 200 3641 "-" "PostmanRuntime/7.43.0" 0.077
+203.0.113.24 - - [14/Dec/2026:10:00:34 +0000] "GET /login HTTP/1.1" 200 10307 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.196
+198.51.100.100 - - [14/Dec/2026:15:45:26 +0000] "GET /missing-page HTTP/1.1" 403 1091 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.122
+203.0.113.81 - - [14/Dec/2026:14:36:16 +0000] "GET /index.html HTTP/1.1" 200 9712 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.108
+198.51.100.100 - - [14/Dec/2026:08:54:38 +0000] "POST /checkout HTTP/1.1" 200 4871 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.572
+172.16.0.12 - - [14/Dec/2026:13:36:36 +0000] "GET /images/logo.png HTTP/1.1" 301 11003 "-" "PostmanRuntime/7.43.0" 0.058
+192.0.2.44 - - [14/Dec/2026:10:52:45 +0000] "GET /api/users HTTP/1.1" 502 7217 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.057
+203.0.113.5 - - [14/Dec/2026:11:58:10 +0000] "GET /robots.txt HTTP/1.1" 404 4733 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.190
+172.16.1.20 - - [14/Dec/2026:12:03:13 +0000] "GET /images/logo.png HTTP/1.1" 400 6077 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.231
+203.0.113.24 - - [14/Dec/2026:08:44:46 +0000] "POST /checkout HTTP/1.1" 403 4797 "-" "PostmanRuntime/7.43.0" 0.196
+198.51.100.7 - - [14/Dec/2026:13:42:13 +0000] "GET /products HTTP/1.1" 500 1452 "-" "PostmanRuntime/7.43.0" 0.408
+192.0.2.44 - - [14/Dec/2026:13:22:14 +0000] "POST /api/orders HTTP/1.1" 502 3685 "-" "PostmanRuntime/7.43.0" 0.384
+172.16.1.20 - - [14/Dec/2026:13:57:07 +0000] "GET /about HTTP/1.1" 400 2635 "-" "PostmanRuntime/7.43.0" 0.087
+203.0.113.5 - - [14/Dec/2026:09:13:07 +0000] "GET /api/search?q=python HTTP/1.1" 200 7813 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.111
+203.0.113.99 - - [14/Dec/2026:10:10:27 +0000] "GET / HTTP/1.1" 404 10260 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.314
+172.16.0.12 - - [14/Dec/2026:13:09:18 +0000] "GET /login HTTP/1.1" 200 9470 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.207
+192.168.1.10 - - [14/Dec/2026:12:26:19 +0000] "POST /login HTTP/1.1" 502 3996 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.043
+198.51.100.100 - - [14/Dec/2026:15:12:14 +0000] "POST /login HTTP/1.1" 401 6118 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.017
+192.168.1.10 - - [14/Dec/2026:08:56:22 +0000] "POST /checkout HTTP/1.1" 301 11730 "-" "PostmanRuntime/7.43.0" 0.033
+203.0.113.99 - - [14/Dec/2026:11:25:42 +0000] "GET /admin HTTP/1.1" 200 10909 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.074
+203.0.113.99 - - [14/Dec/2026:10:01:43 +0000] "GET /products HTTP/1.1" 302 8660 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.055
+172.16.0.12 - - [14/Dec/2026:13:29:58 +0000] "GET /missing-page HTTP/1.1" 400 308 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.111
+198.51.100.7 - - [14/Dec/2026:13:51:25 +0000] "GET /index.html HTTP/1.1" 401 4800 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.068
+192.0.2.44 - - [14/Dec/2026:14:01:03 +0000] "GET /robots.txt HTTP/1.1" 200 3973 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.093
+172.16.0.12 - - [14/Dec/2026:12:21:36 +0000] "POST /checkout HTTP/1.1" 400 3652 "-" "curl/8.5.0" 0.158
+192.168.1.10 - - [14/Dec/2026:09:09:50 +0000] "POST /login HTTP/1.1" 200 9596 "-" "PostmanRuntime/7.43.0" 0.128
+192.168.1.10 - - [14/Dec/2026:09:20:12 +0000] "POST /logout HTTP/1.1" 403 1116 "-" "PostmanRuntime/7.43.0" 0.115
+198.51.100.100 - - [14/Dec/2026:14:37:34 +0000] "GET / HTTP/1.1" 500 11042 "-" "curl/8.5.0" 0.041
+10.10.0.3 - - [14/Dec/2026:09:59:48 +0000] "GET /images/logo.png HTTP/1.1" 200 6930 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.217
+192.0.2.44 - - [14/Dec/2026:10:24:27 +0000] "POST /checkout HTTP/1.1" 401 2947 "-" "curl/8.5.0" 0.177
+192.0.2.44 - - [14/Dec/2026:10:05:30 +0000] "GET /admin HTTP/1.1" 200 6396 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.093
+203.0.113.99 - - [14/Dec/2026:14:13:45 +0000] "GET /api/search?q=python HTTP/1.1" 401 7077 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.345
+172.16.0.12 - - [14/Dec/2026:13:27:34 +0000] "POST /logout HTTP/1.1" 403 839 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.335
+192.168.1.15 - - [14/Dec/2026:09:11:10 +0000] "GET /images/logo.png HTTP/1.1" 404 10087 "-" "curl/8.5.0" 0.117
+203.0.113.99 - - [14/Dec/2026:15:57:46 +0000] "POST /api/orders HTTP/1.1" 301 911 "-" "curl/8.5.0" 0.178
+192.0.2.18 - - [14/Dec/2026:11:11:25 +0000] "GET /missing-page HTTP/1.1" 302 9850 "-" "curl/8.5.0" 0.330
+203.0.113.24 - - [14/Dec/2026:14:58:15 +0000] "GET /products HTTP/1.1" 400 4009 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.149
+198.51.100.7 - - [14/Dec/2026:14:46:07 +0000] "GET / HTTP/1.1" 500 316 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.125
+10.0.0.5 - - [14/Dec/2026:14:15:36 +0000] "POST /checkout HTTP/1.1" 200 5375 "-" "curl/8.5.0" 0.096
+198.51.100.100 - - [14/Dec/2026:10:22:42 +0000] "GET /admin HTTP/1.1" 200 8983 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.094
+198.51.100.100 - - [14/Dec/2026:09:51:14 +0000] "POST /api/orders HTTP/1.1" 502 6970 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.130
+198.51.100.42 - - [14/Dec/2026:12:24:11 +0000] "GET /about HTTP/1.1" 401 4357 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.207
+10.10.0.3 - - [14/Dec/2026:09:05:02 +0000] "GET /api/search?q=python HTTP/1.1" 404 3964 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.087
+192.168.1.15 - - [14/Dec/2026:11:38:45 +0000] "POST /login HTTP/1.1" 401 5744 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.323
+203.0.113.24 - - [14/Dec/2026:08:02:53 +0000] "POST /api/orders HTTP/1.1" 404 1692 "-" "PostmanRuntime/7.43.0" 0.257
+10.0.0.5 - - [14/Dec/2026:10:23:40 +0000] "GET /index.html HTTP/1.1" 200 3833 "-" "curl/8.5.0" 0.070
+172.16.1.20 - - [14/Dec/2026:13:58:21 +0000] "POST /api/orders HTTP/1.1" 403 8736 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.046
+198.51.100.7 - - [14/Dec/2026:15:19:02 +0000] "GET /api/search?q=python HTTP/1.1" 404 8689 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.147
+192.0.2.44 - - [14/Dec/2026:08:19:41 +0000] "GET /login HTTP/1.1" 404 6093 "-" "curl/8.5.0" 0.201
+10.0.0.5 - - [14/Dec/2026:12:42:45 +0000] "GET /admin HTTP/1.1" 200 451 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.157
+203.0.113.99 - - [14/Dec/2026:15:33:09 +0000] "GET /products HTTP/1.1" 500 9360 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.265
+198.51.100.7 - - [14/Dec/2026:12:08:21 +0000] "GET /admin HTTP/1.1" 200 6818 "-" "curl/8.5.0" 0.127
+203.0.113.99 - - [14/Dec/2026:08:39:31 +0000] "GET /index.html HTTP/1.1" 401 8443 "-" "curl/8.5.0" 0.155
+192.0.2.44 - - [14/Dec/2026:10:12:51 +0000] "GET /images/logo.png HTTP/1.1" 502 5765 "-" "curl/8.5.0" 0.357
+172.16.1.20 - - [14/Dec/2026:12:23:13 +0000] "GET /admin HTTP/1.1" 200 2104 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.065
+198.51.100.100 - - [14/Dec/2026:15:16:59 +0000] "GET /robots.txt HTTP/1.1" 200 5372 "-" "PostmanRuntime/7.43.0" 0.092
+192.168.1.10 - - [14/Dec/2026:10:15:34 +0000] "GET /robots.txt HTTP/1.1" 200 4906 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.343
+198.51.100.7 - - [14/Dec/2026:10:26:57 +0000] "POST /logout HTTP/1.1" 403 3194 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.341
+198.51.100.7 - - [14/Dec/2026:15:56:38 +0000] "GET /robots.txt HTTP/1.1" 200 4548 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.067
+10.10.0.3 - - [14/Dec/2026:09:25:11 +0000] "GET /admin HTTP/1.1" 301 1947 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.380
+192.0.2.18 - - [14/Dec/2026:08:23:04 +0000] "GET /api/search?q=python HTTP/1.1" 401 8101 "-" "PostmanRuntime/7.43.0" 0.086
+10.10.0.3 - - [14/Dec/2026:09:39:52 +0000] "GET /products HTTP/1.1" 400 8574 "-" "PostmanRuntime/7.43.0" 0.075
+203.0.113.24 - - [14/Dec/2026:15:16:30 +0000] "GET / HTTP/1.1" 401 7133 "-" "PostmanRuntime/7.43.0" 0.104
+198.51.100.42 - - [14/Dec/2026:15:03:44 +0000] "POST /api/orders HTTP/1.1" 404 3063 "-" "PostmanRuntime/7.43.0" 0.104
+172.16.0.12 - - [14/Dec/2026:08:04:35 +0000] "GET /api/users HTTP/1.1" 500 393 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.163
+198.51.100.42 - - [14/Dec/2026:15:50:40 +0000] "GET /api/users HTTP/1.1" 403 4454 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.062
+172.16.0.12 - - [14/Dec/2026:11:19:50 +0000] "GET /admin HTTP/1.1" 301 3213 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.111
+198.51.100.42 - - [14/Dec/2026:10:32:42 +0000] "GET /api/search?q=python HTTP/1.1" 302 7584 "-" "PostmanRuntime/7.43.0" 0.067
+198.51.100.100 - - [14/Dec/2026:14:33:39 +0000] "POST /login HTTP/1.1" 200 4622 "-" "curl/8.5.0" 0.283
+198.51.100.7 - - [14/Dec/2026:14:43:20 +0000] "GET /login HTTP/1.1" 502 2650 "-" "curl/8.5.0" 0.107
+172.16.0.12 - - [14/Dec/2026:12:42:21 +0000] "GET /login HTTP/1.1" 404 8948 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.454
+203.0.113.81 - - [14/Dec/2026:08:26:03 +0000] "GET /about HTTP/1.1" 403 6727 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.057
+10.10.0.3 - - [14/Dec/2026:15:38:11 +0000] "GET /products HTTP/1.1" 400 10519 "-" "PostmanRuntime/7.43.0" 0.066
+172.16.1.20 - - [14/Dec/2026:11:07:56 +0000] "GET /missing-page HTTP/1.1" 200 524 "-" "PostmanRuntime/7.43.0" 0.092
+198.51.100.7 - - [14/Dec/2026:13:54:54 +0000] "GET /admin HTTP/1.1" 403 10835 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 1.430
+198.51.100.42 - - [14/Dec/2026:12:38:46 +0000] "GET /api/users HTTP/1.1" 404 8187 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.219
+10.0.0.5 - - [14/Dec/2026:12:13:16 +0000] "GET /admin HTTP/1.1" 200 10549 "-" "curl/8.5.0" 0.084
+10.10.0.3 - - [14/Dec/2026:08:43:12 +0000] "POST /logout HTTP/1.1" 200 2854 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.081
+203.0.113.5 - - [14/Dec/2026:13:52:03 +0000] "GET /products HTTP/1.1" 403 6679 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.063
+203.0.113.5 - - [14/Dec/2026:12:05:55 +0000] "GET /admin HTTP/1.1" 401 6982 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.057
+203.0.113.5 - - [14/Dec/2026:08:43:43 +0000] "GET /robots.txt HTTP/1.1" 500 3650 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.067
+172.16.1.20 - - [14/Dec/2026:12:59:31 +0000] "POST /logout HTTP/1.1" 400 1081 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.038
+192.168.1.15 - - [14/Dec/2026:09:24:48 +0000] "GET /products HTTP/1.1" 403 1581 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.708
+198.51.100.7 - - [14/Dec/2026:10:35:11 +0000] "POST /login HTTP/1.1" 500 7460 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.135
+192.168.1.10 - - [14/Dec/2026:11:14:52 +0000] "GET / HTTP/1.1" 404 5528 "-" "PostmanRuntime/7.43.0" 0.283
+172.16.1.20 - - [14/Dec/2026:12:02:56 +0000] "GET /products HTTP/1.1" 401 2413 "-" "PostmanRuntime/7.43.0" 0.037
+10.0.0.5 - - [14/Dec/2026:13:49:16 +0000] "GET /about HTTP/1.1" 404 8945 "-" "PostmanRuntime/7.43.0" 0.074
+198.51.100.7 - - [14/Dec/2026:12:01:18 +0000] "GET /missing-page HTTP/1.1" 200 5244 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.086
+192.168.1.10 - - [14/Dec/2026:15:25:18 +0000] "GET / HTTP/1.1" 401 2433 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.074
+203.0.113.5 - - [14/Dec/2026:14:52:35 +0000] "POST /logout HTTP/1.1" 400 8016 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.034
+192.0.2.44 - - [14/Dec/2026:08:03:56 +0000] "POST /login HTTP/1.1" 502 9181 "-" "PostmanRuntime/7.43.0" 0.083
+10.0.0.5 - - [14/Dec/2026:09:29:10 +0000] "POST /api/orders HTTP/1.1" 200 11913 "-" "curl/8.5.0" 0.189
+198.51.100.7 - - [14/Dec/2026:11:50:35 +0000] "GET /products HTTP/1.1" 200 10445 "-" "PostmanRuntime/7.43.0" 0.024
+192.0.2.18 - - [14/Dec/2026:10:28:28 +0000] "GET /robots.txt HTTP/1.1" 404 4864 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.171
+10.0.0.5 - - [14/Dec/2026:09:39:37 +0000] "POST /login HTTP/1.1" 200 2438 "-" "PostmanRuntime/7.43.0" 0.050
+172.16.0.12 - - [14/Dec/2026:13:40:06 +0000] "GET /products HTTP/1.1" 500 8260 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.029
+192.168.1.15 - - [14/Dec/2026:09:08:17 +0000] "GET /products HTTP/1.1" 200 11917 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.102
+203.0.113.24 - - [14/Dec/2026:09:58:36 +0000] "GET / HTTP/1.1" 400 5801 "-" "curl/8.5.0" 0.066
+198.51.100.42 - - [14/Dec/2026:15:12:13 +0000] "GET /images/logo.png HTTP/1.1" 500 719 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.025
+192.168.1.10 - - [14/Dec/2026:11:34:18 +0000] "GET /products HTTP/1.1" 502 1369 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.119
+10.10.0.3 - - [14/Dec/2026:09:06:36 +0000] "POST /api/orders HTTP/1.1" 200 11909 "-" "curl/8.5.0" 0.025
+198.51.100.7 - - [14/Dec/2026:09:48:46 +0000] "GET /robots.txt HTTP/1.1" 200 7750 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.158
+172.16.0.12 - - [14/Dec/2026:10:50:27 +0000] "POST /api/orders HTTP/1.1" 404 5493 "-" "PostmanRuntime/7.43.0" 0.020
+203.0.113.99 - - [14/Dec/2026:12:22:48 +0000] "GET /index.html HTTP/1.1" 200 10661 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 1.656
+192.168.1.15 - - [14/Dec/2026:11:57:06 +0000] "POST /login HTTP/1.1" 404 5516 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.134
+192.168.1.10 - - [14/Dec/2026:15:07:52 +0000] "GET / HTTP/1.1" 403 11517 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.102
+192.0.2.18 - - [14/Dec/2026:09:26:07 +0000] "GET /index.html HTTP/1.1" 200 8390 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.025
+192.168.1.10 - - [14/Dec/2026:09:24:03 +0000] "GET /api/users HTTP/1.1" 404 11690 "-" "curl/8.5.0" 0.117
+198.51.100.7 - - [14/Dec/2026:15:10:39 +0000] "GET /api/users HTTP/1.1" 401 10761 "-" "curl/8.5.0" 0.678
+203.0.113.5 - - [14/Dec/2026:14:16:25 +0000] "POST /login HTTP/1.1" 200 6389 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.088
+172.16.0.12 - - [14/Dec/2026:13:05:18 +0000] "GET /robots.txt HTTP/1.1" 400 5028 "-" "PostmanRuntime/7.43.0" 0.124
+203.0.113.24 - - [14/Dec/2026:10:56:46 +0000] "GET /about HTTP/1.1" 301 7874 "-" "PostmanRuntime/7.43.0" 0.018
+203.0.113.24 - - [14/Dec/2026:09:24:39 +0000] "GET /index.html HTTP/1.1" 401 7562 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.076
+172.16.0.12 - - [14/Dec/2026:13:48:26 +0000] "GET / HTTP/1.1" 502 8489 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.090
+192.0.2.44 - - [14/Dec/2026:15:03:48 +0000] "GET /api/search?q=python HTTP/1.1" 301 10361 "-" "PostmanRuntime/7.43.0" 0.031
+10.10.0.3 - - [14/Dec/2026:12:46:12 +0000] "POST /api/orders HTTP/1.1" 200 11393 "-" "PostmanRuntime/7.43.0" 0.110
+203.0.113.81 - - [14/Dec/2026:13:50:01 +0000] "GET /api/users HTTP/1.1" 302 5476 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.036
+192.168.1.10 - - [14/Dec/2026:09:37:33 +0000] "GET /api/search?q=python HTTP/1.1" 200 712 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.050
+192.168.1.10 - - [14/Dec/2026:15:36:43 +0000] "GET /admin HTTP/1.1" 404 6566 "-" "PostmanRuntime/7.43.0" 0.175
+203.0.113.81 - - [14/Dec/2026:10:00:32 +0000] "GET / HTTP/1.1" 301 10127 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.098
+203.0.113.99 - - [14/Dec/2026:15:28:56 +0000] "GET /robots.txt HTTP/1.1" 302 6246 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.156
+10.10.0.3 - - [14/Dec/2026:09:57:54 +0000] "GET /products HTTP/1.1" 200 8711 "-" "PostmanRuntime/7.43.0" 0.117
+198.51.100.100 - - [14/Dec/2026:13:41:30 +0000] "POST /login HTTP/1.1" 403 3131 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.133
+192.0.2.18 - - [14/Dec/2026:11:15:29 +0000] "POST /checkout HTTP/1.1" 403 11250 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.094
+203.0.113.24 - - [14/Dec/2026:13:00:21 +0000] "GET /missing-page HTTP/1.1" 200 6779 "-" "PostmanRuntime/7.43.0" 0.113
+192.0.2.44 - - [14/Dec/2026:10:52:06 +0000] "GET /images/logo.png HTTP/1.1" 301 9212 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.301
+10.0.0.5 - - [14/Dec/2026:11:55:09 +0000] "GET /missing-page HTTP/1.1" 404 5499 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.156
+10.0.0.5 - - [14/Dec/2026:14:46:38 +0000] "GET /missing-page HTTP/1.1" 401 4362 "-" "curl/8.5.0" 0.078
+192.168.1.10 - - [14/Dec/2026:10:35:21 +0000] "GET /robots.txt HTTP/1.1" 200 9960 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.036
+172.16.1.20 - - [14/Dec/2026:13:03:49 +0000] "GET /about HTTP/1.1" 401 9549 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.041
+203.0.113.81 - - [14/Dec/2026:10:16:27 +0000] "GET /api/users HTTP/1.1" 403 4017 "-" "PostmanRuntime/7.43.0" 0.069
+10.0.0.5 - - [14/Dec/2026:14:41:00 +0000] "GET /admin HTTP/1.1" 200 1464 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.488
+172.16.0.12 - - [14/Dec/2026:14:23:50 +0000] "GET /api/search?q=python HTTP/1.1" 500 9640 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.180
+192.168.1.10 - - [14/Dec/2026:13:14:43 +0000] "GET /robots.txt HTTP/1.1" 502 6451 "-" "curl/8.5.0" 0.196
+10.0.0.5 - - [14/Dec/2026:15:55:01 +0000] "POST /logout HTTP/1.1" 200 3914 "-" "PostmanRuntime/7.43.0" 0.134
+192.168.1.10 - - [14/Dec/2026:13:08:31 +0000] "GET /api/users HTTP/1.1" 401 2650 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.050
+192.168.1.10 - - [14/Dec/2026:11:34:33 +0000] "POST /checkout HTTP/1.1" 500 7500 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.251
+198.51.100.7 - - [14/Dec/2026:15:09:27 +0000] "POST /api/orders HTTP/1.1" 200 6660 "-" "curl/8.5.0" 0.054
+192.0.2.44 - - [14/Dec/2026:12:59:21 +0000] "GET /robots.txt HTTP/1.1" 200 6740 "-" "curl/8.5.0" 0.064
+192.0.2.18 - - [14/Dec/2026:14:56:10 +0000] "GET /robots.txt HTTP/1.1" 200 2409 "-" "curl/8.5.0" 0.107
+198.51.100.100 - - [14/Dec/2026:13:06:28 +0000] "GET /admin HTTP/1.1" 200 10292 "-" "curl/8.5.0" 0.068
+198.51.100.42 - - [14/Dec/2026:08:48:55 +0000] "POST /checkout HTTP/1.1" 403 2043 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.167
+198.51.100.7 - - [14/Dec/2026:13:24:20 +0000] "GET /api/users HTTP/1.1" 301 10938 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.043
+192.0.2.44 - - [14/Dec/2026:12:01:30 +0000] "GET /api/search?q=python HTTP/1.1" 502 10410 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.191
+203.0.113.24 - - [14/Dec/2026:15:45:43 +0000] "GET /missing-page HTTP/1.1" 500 1605 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.042
+198.51.100.42 - - [14/Dec/2026:12:53:49 +0000] "POST /login HTTP/1.1" 500 3671 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.047
+203.0.113.99 - - [14/Dec/2026:14:38:38 +0000] "GET /images/logo.png HTTP/1.1" 403 2515 "-" "curl/8.5.0" 0.248
+192.0.2.44 - - [14/Dec/2026:12:47:42 +0000] "POST /logout HTTP/1.1" 404 912 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.078
+192.0.2.18 - - [14/Dec/2026:10:28:09 +0000] "GET /robots.txt HTTP/1.1" 403 1069 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.046
+10.0.0.5 - - [14/Dec/2026:14:02:04 +0000] "POST /checkout HTTP/1.1" 200 11015 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.089
+10.10.0.3 - - [14/Dec/2026:11:31:05 +0000] "POST /logout HTTP/1.1" 404 3987 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.423
+172.16.1.20 - - [14/Dec/2026:15:53:22 +0000] "GET /api/users HTTP/1.1" 400 9982 "-" "PostmanRuntime/7.43.0" 0.117
+172.16.0.12 - - [14/Dec/2026:08:11:44 +0000] "GET /about HTTP/1.1" 500 851 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.053
+172.16.0.12 - - [14/Dec/2026:09:25:44 +0000] "POST /api/orders HTTP/1.1" 500 501 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.080
+198.51.100.7 - - [14/Dec/2026:15:23:24 +0000] "GET /about HTTP/1.1" 200 1215 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.460
+203.0.113.99 - - [14/Dec/2026:09:22:51 +0000] "GET /products HTTP/1.1" 200 5799 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.543
+203.0.113.5 - - [14/Dec/2026:14:10:16 +0000] "POST /api/orders HTTP/1.1" 401 10234 "-" "curl/8.5.0" 0.566
+198.51.100.7 - - [14/Dec/2026:11:52:54 +0000] "GET /admin HTTP/1.1" 200 5318 "-" "PostmanRuntime/7.43.0" 0.256
+203.0.113.24 - - [14/Dec/2026:09:15:40 +0000] "POST /login HTTP/1.1" 404 9719 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.147
+203.0.113.81 - - [14/Dec/2026:12:46:04 +0000] "GET /robots.txt HTTP/1.1" 500 2415 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.039
+198.51.100.100 - - [14/Dec/2026:09:26:18 +0000] "POST /logout HTTP/1.1" 403 5401 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.031
+203.0.113.24 - - [14/Dec/2026:14:37:04 +0000] "GET /api/users HTTP/1.1" 200 683 "-" "curl/8.5.0" 0.091
+203.0.113.5 - - [14/Dec/2026:14:43:13 +0000] "POST /logout HTTP/1.1" 404 4685 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.062
+203.0.113.24 - - [14/Dec/2026:13:34:13 +0000] "GET / HTTP/1.1" 502 10308 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.053
+192.0.2.44 - - [14/Dec/2026:14:15:23 +0000] "POST /login HTTP/1.1" 200 627 "-" "curl/8.5.0" 0.060
+203.0.113.24 - - [14/Dec/2026:12:16:00 +0000] "GET /about HTTP/1.1" 403 11865 "-" "curl/8.5.0" 0.142
+172.16.0.12 - - [14/Dec/2026:09:29:26 +0000] "GET /images/logo.png HTTP/1.1" 200 3366 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.059
+172.16.1.20 - - [14/Dec/2026:10:01:32 +0000] "GET /products HTTP/1.1" 302 11199 "-" "curl/8.5.0" 0.109
+172.16.1.20 - - [14/Dec/2026:11:41:06 +0000] "POST /login HTTP/1.1" 302 885 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.257
+10.0.0.5 - - [14/Dec/2026:13:12:21 +0000] "GET /admin HTTP/1.1" 500 9928 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.127
+203.0.113.99 - - [14/Dec/2026:12:09:31 +0000] "GET /index.html HTTP/1.1" 400 894 "-" "PostmanRuntime/7.43.0" 0.220
+10.0.0.5 - - [14/Dec/2026:13:04:34 +0000] "GET /robots.txt HTTP/1.1" 200 6547 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.118
+198.51.100.7 - - [14/Dec/2026:11:37:22 +0000] "GET /products HTTP/1.1" 400 5189 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.187
+10.0.0.5 - - [14/Dec/2026:08:29:47 +0000] "GET /products HTTP/1.1" 403 11504 "-" "curl/8.5.0" 0.114
+192.168.1.15 - - [14/Dec/2026:09:01:48 +0000] "GET /robots.txt HTTP/1.1" 401 3145 "-" "curl/8.5.0" 0.151
+198.51.100.42 - - [14/Dec/2026:09:37:41 +0000] "GET /images/logo.png HTTP/1.1" 200 7633 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.171
+172.16.1.20 - - [14/Dec/2026:10:16:34 +0000] "GET /images/logo.png HTTP/1.1" 200 5509 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.470
+192.168.1.15 - - [14/Dec/2026:12:05:25 +0000] "GET /index.html HTTP/1.1" 500 10588 "-" "curl/8.5.0" 0.075
+203.0.113.5 - - [14/Dec/2026:13:34:16 +0000] "GET /missing-page HTTP/1.1" 401 2819 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.085
+172.16.1.20 - - [14/Dec/2026:15:55:50 +0000] "GET /api/users HTTP/1.1" 403 11005 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.201
+203.0.113.24 - - [14/Dec/2026:08:28:01 +0000] "GET /missing-page HTTP/1.1" 500 7074 "-" "curl/8.5.0" 0.042
+203.0.113.81 - - [14/Dec/2026:09:04:12 +0000] "POST /checkout HTTP/1.1" 200 2355 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.110
+192.0.2.44 - - [14/Dec/2026:10:09:54 +0000] "POST /logout HTTP/1.1" 400 3753 "-" "curl/8.5.0" 0.140
+172.16.0.12 - - [14/Dec/2026:13:27:44 +0000] "GET /index.html HTTP/1.1" 403 307 "-" "PostmanRuntime/7.43.0" 0.051
+198.51.100.100 - - [14/Dec/2026:08:26:42 +0000] "GET /about HTTP/1.1" 200 3228 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.028
+203.0.113.24 - - [14/Dec/2026:14:04:16 +0000] "GET /api/search?q=python HTTP/1.1" 200 9671 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.215
+192.168.1.10 - - [14/Dec/2026:09:37:20 +0000] "GET /index.html HTTP/1.1" 302 2843 "-" "PostmanRuntime/7.43.0" 0.203
+192.0.2.44 - - [14/Dec/2026:09:36:53 +0000] "GET /missing-page HTTP/1.1" 401 7660 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.189
+192.168.1.15 - - [14/Dec/2026:10:56:18 +0000] "GET /missing-page HTTP/1.1" 200 6238 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.036
+203.0.113.5 - - [14/Dec/2026:10:59:47 +0000] "GET /api/search?q=python HTTP/1.1" 200 8835 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.095
+192.0.2.44 - - [14/Dec/2026:13:12:02 +0000] "GET / HTTP/1.1" 200 10505 "-" "PostmanRuntime/7.43.0" 0.116
+172.16.1.20 - - [14/Dec/2026:10:36:50 +0000] "GET /missing-page HTTP/1.1" 500 7196 "-" "PostmanRuntime/7.43.0" 0.138
+192.0.2.44 - - [14/Dec/2026:09:10:50 +0000] "GET /admin HTTP/1.1" 301 10264 "-" "curl/8.5.0" 0.133
+172.16.0.12 - - [14/Dec/2026:13:32:49 +0000] "GET /missing-page HTTP/1.1" 200 4012 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.135
+192.0.2.18 - - [14/Dec/2026:11:46:07 +0000] "GET /admin HTTP/1.1" 302 945 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.066
+192.168.1.10 - - [14/Dec/2026:14:16:50 +0000] "POST /checkout HTTP/1.1" 200 4814 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.077
+203.0.113.99 - - [14/Dec/2026:14:58:54 +0000] "GET /about HTTP/1.1" 301 300 "-" "curl/8.5.0" 0.050
+203.0.113.5 - - [14/Dec/2026:08:15:54 +0000] "GET /admin HTTP/1.1" 403 3077 "-" "curl/8.5.0" 0.337
+192.0.2.18 - - [14/Dec/2026:09:14:08 +0000] "GET / HTTP/1.1" 404 8088 "-" "PostmanRuntime/7.43.0" 0.046
+172.16.1.20 - - [14/Dec/2026:15:08:09 +0000] "GET /api/users HTTP/1.1" 400 6982 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.118
+203.0.113.99 - - [14/Dec/2026:09:53:44 +0000] "GET /about HTTP/1.1" 200 9660 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.395
+192.168.1.15 - - [14/Dec/2026:15:39:09 +0000] "GET /login HTTP/1.1" 200 710 "-" "PostmanRuntime/7.43.0" 0.078
+10.10.0.3 - - [14/Dec/2026:13:30:47 +0000] "GET /login HTTP/1.1" 403 6582 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.068
+203.0.113.5 - - [14/Dec/2026:14:27:40 +0000] "GET /api/search?q=python HTTP/1.1" 301 718 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.079
+198.51.100.42 - - [14/Dec/2026:09:58:02 +0000] "GET /images/logo.png HTTP/1.1" 200 8803 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.082
+192.0.2.18 - - [14/Dec/2026:12:02:21 +0000] "POST /login HTTP/1.1" 200 8490 "-" "PostmanRuntime/7.43.0" 0.031
+203.0.113.24 - - [14/Dec/2026:12:24:02 +0000] "POST /login HTTP/1.1" 301 8779 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.075
+10.10.0.3 - - [14/Dec/2026:09:12:28 +0000] "GET /about HTTP/1.1" 404 3561 "-" "PostmanRuntime/7.43.0" 0.196
+192.168.1.15 - - [14/Dec/2026:08:24:02 +0000] "GET / HTTP/1.1" 200 11456 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.014
+203.0.113.99 - - [14/Dec/2026:14:47:10 +0000] "GET /missing-page HTTP/1.1" 404 5319 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.141
+198.51.100.7 - - [14/Dec/2026:12:50:41 +0000] "GET /products HTTP/1.1" 200 5428 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.346
+203.0.113.24 - - [14/Dec/2026:09:02:30 +0000] "GET /login HTTP/1.1" 200 449 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.462
+198.51.100.7 - - [14/Dec/2026:13:00:01 +0000] "GET /about HTTP/1.1" 301 5418 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.295
+192.168.1.15 - - [14/Dec/2026:11:04:59 +0000] "GET /products HTTP/1.1" 403 9056 "-" "curl/8.5.0" 0.101
+172.16.1.20 - - [14/Dec/2026:08:57:51 +0000] "POST /checkout HTTP/1.1" 200 6484 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.038
+203.0.113.5 - - [14/Dec/2026:13:43:46 +0000] "GET /admin HTTP/1.1" 403 11507 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.226
+198.51.100.42 - - [14/Dec/2026:14:29:20 +0000] "GET /api/search?q=python HTTP/1.1" 200 11191 "-" "curl/8.5.0" 0.123
+192.168.1.15 - - [14/Dec/2026:14:13:48 +0000] "GET /images/logo.png HTTP/1.1" 200 10758 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.190
+198.51.100.7 - - [14/Dec/2026:10:20:55 +0000] "GET /login HTTP/1.1" 403 6154 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.068
+192.0.2.18 - - [14/Dec/2026:12:07:33 +0000] "GET /api/search?q=python HTTP/1.1" 301 8187 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.032
+172.16.0.12 - - [14/Dec/2026:10:34:09 +0000] "GET /images/logo.png HTTP/1.1" 200 5911 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.131
+10.0.0.5 - - [14/Dec/2026:15:15:08 +0000] "GET /api/search?q=python HTTP/1.1" 500 1952 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.056
+203.0.113.99 - - [14/Dec/2026:13:22:30 +0000] "GET /images/logo.png HTTP/1.1" 302 6973 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.069
+172.16.0.12 - - [14/Dec/2026:11:06:04 +0000] "POST /api/orders HTTP/1.1" 200 3611 "-" "curl/8.5.0" 0.318
+192.0.2.44 - - [14/Dec/2026:12:57:23 +0000] "GET /missing-page HTTP/1.1" 301 11572 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.038
+203.0.113.5 - - [14/Dec/2026:13:13:35 +0000] "POST /logout HTTP/1.1" 500 8172 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.030
+203.0.113.99 - - [14/Dec/2026:09:36:12 +0000] "GET /index.html HTTP/1.1" 400 5246 "-" "curl/8.5.0" 0.202
+198.51.100.100 - - [14/Dec/2026:08:49:26 +0000] "POST /checkout HTTP/1.1" 200 3765 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.507
+192.0.2.18 - - [14/Dec/2026:09:21:29 +0000] "GET /login HTTP/1.1" 404 7621 "-" "PostmanRuntime/7.43.0" 0.119
+172.16.0.12 - - [14/Dec/2026:14:12:11 +0000] "POST /login HTTP/1.1" 200 5387 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.029
+172.16.1.20 - - [14/Dec/2026:14:32:00 +0000] "POST /logout HTTP/1.1" 302 5840 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.151
+10.10.0.3 - - [14/Dec/2026:11:21:38 +0000] "GET /products HTTP/1.1" 200 9192 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.053
+198.51.100.7 - - [14/Dec/2026:13:22:18 +0000] "POST /api/orders HTTP/1.1" 500 6659 "-" "curl/8.5.0" 0.201
+10.0.0.5 - - [14/Dec/2026:09:55:21 +0000] "POST /api/orders HTTP/1.1" 401 11054 "-" "PostmanRuntime/7.43.0" 0.066
+10.0.0.5 - - [14/Dec/2026:15:38:43 +0000] "GET /api/search?q=python HTTP/1.1" 301 7035 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.145
+198.51.100.100 - - [14/Dec/2026:14:33:56 +0000] "GET / HTTP/1.1" 200 8174 "-" "curl/8.5.0" 0.062
+10.10.0.3 - - [14/Dec/2026:14:19:46 +0000] "GET /images/logo.png HTTP/1.1" 502 10102 "-" "curl/8.5.0" 0.531
+203.0.113.99 - - [14/Dec/2026:15:27:52 +0000] "POST /api/orders HTTP/1.1" 401 7573 "-" "curl/8.5.0" 0.090
+192.0.2.44 - - [14/Dec/2026:12:32:03 +0000] "GET / HTTP/1.1" 403 4078 "-" "PostmanRuntime/7.43.0" 0.165
+192.0.2.44 - - [14/Dec/2026:08:20:40 +0000] "GET /api/users HTTP/1.1" 200 9508 "-" "PostmanRuntime/7.43.0" 0.107
+172.16.0.12 - - [14/Dec/2026:09:17:35 +0000] "GET /robots.txt HTTP/1.1" 200 8824 "-" "PostmanRuntime/7.43.0" 1.735
+192.168.1.15 - - [14/Dec/2026:13:44:25 +0000] "POST /login HTTP/1.1" 400 11074 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.275
+192.0.2.44 - - [14/Dec/2026:12:52:11 +0000] "GET / HTTP/1.1" 301 376 "-" "curl/8.5.0" 0.102
+192.0.2.44 - - [14/Dec/2026:11:49:55 +0000] "GET /robots.txt HTTP/1.1" 301 5982 "-" "PostmanRuntime/7.43.0" 0.082
+203.0.113.5 - - [14/Dec/2026:15:08:43 +0000] "GET /products HTTP/1.1" 500 9435 "-" "PostmanRuntime/7.43.0" 0.046
+203.0.113.24 - - [14/Dec/2026:13:58:26 +0000] "GET /admin HTTP/1.1" 200 4980 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.342
+172.16.0.12 - - [14/Dec/2026:12:36:07 +0000] "GET /index.html HTTP/1.1" 200 1459 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.216
+192.0.2.44 - - [14/Dec/2026:15:48:30 +0000] "GET /products HTTP/1.1" 200 4409 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.037
+198.51.100.100 - - [14/Dec/2026:15:21:11 +0000] "GET /images/logo.png HTTP/1.1" 301 3073 "-" "curl/8.5.0" 0.037
+203.0.113.24 - - [14/Dec/2026:15:50:46 +0000] "GET /missing-page HTTP/1.1" 401 742 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.088
+192.0.2.44 - - [14/Dec/2026:15:37:26 +0000] "POST /logout HTTP/1.1" 200 8325 "-" "curl/8.5.0" 0.200
+198.51.100.7 - - [14/Dec/2026:14:36:29 +0000] "POST /checkout HTTP/1.1" 400 10646 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.038
+192.168.1.10 - - [14/Dec/2026:14:52:35 +0000] "POST /checkout HTTP/1.1" 200 2100 "-" "curl/8.5.0" 0.035
+203.0.113.81 - - [14/Dec/2026:14:50:55 +0000] "GET /images/logo.png HTTP/1.1" 500 8924 "-" "curl/8.5.0" 0.035
+172.16.0.12 - - [14/Dec/2026:12:49:41 +0000] "GET /products HTTP/1.1" 200 7322 "-" "PostmanRuntime/7.43.0" 0.089
+198.51.100.100 - - [14/Dec/2026:12:50:09 +0000] "GET / HTTP/1.1" 200 10643 "-" "PostmanRuntime/7.43.0" 0.031
+172.16.1.20 - - [14/Dec/2026:11:02:56 +0000] "POST /checkout HTTP/1.1" 200 4629 "-" "PostmanRuntime/7.43.0" 0.078
+10.0.0.5 - - [14/Dec/2026:14:08:47 +0000] "GET /images/logo.png HTTP/1.1" 502 4161 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.242
+203.0.113.99 - - [14/Dec/2026:14:16:59 +0000] "GET /api/users HTTP/1.1" 404 3147 "-" "curl/8.5.0" 0.086
+198.51.100.42 - - [14/Dec/2026:10:34:43 +0000] "POST /login HTTP/1.1" 500 4327 "-" "PostmanRuntime/7.43.0" 0.409
+198.51.100.100 - - [14/Dec/2026:09:05:31 +0000] "GET /index.html HTTP/1.1" 500 1615 "-" "PostmanRuntime/7.43.0" 0.194
+192.0.2.18 - - [14/Dec/2026:14:19:55 +0000] "GET /login HTTP/1.1" 200 3218 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.059
+198.51.100.100 - - [14/Dec/2026:15:00:10 +0000] "GET /images/logo.png HTTP/1.1" 200 7195 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.245
+203.0.113.81 - - [14/Dec/2026:08:40:24 +0000] "GET /login HTTP/1.1" 502 4743 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.205
+192.168.1.10 - - [14/Dec/2026:09:37:10 +0000] "GET /products HTTP/1.1" 200 7418 "-" "curl/8.5.0" 0.056
+192.168.1.15 - - [14/Dec/2026:14:59:49 +0000] "GET /login HTTP/1.1" 401 7265 "-" "curl/8.5.0" 0.037
+203.0.113.5 - - [14/Dec/2026:08:19:02 +0000] "GET /products HTTP/1.1" 200 1394 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.110
+172.16.1.20 - - [14/Dec/2026:11:33:15 +0000] "GET / HTTP/1.1" 404 4565 "-" "curl/8.5.0" 0.054
+192.0.2.44 - - [14/Dec/2026:14:26:26 +0000] "GET / HTTP/1.1" 401 8239 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.105
+203.0.113.99 - - [14/Dec/2026:11:29:56 +0000] "POST /login HTTP/1.1" 200 11492 "-" "PostmanRuntime/7.43.0" 0.257
+203.0.113.99 - - [14/Dec/2026:11:02:06 +0000] "POST /logout HTTP/1.1" 301 11371 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.083
+198.51.100.42 - - [14/Dec/2026:08:43:56 +0000] "GET /about HTTP/1.1" 301 7730 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.183
+203.0.113.24 - - [14/Dec/2026:11:29:48 +0000] "GET /about HTTP/1.1" 200 11025 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.027
+198.51.100.100 - - [14/Dec/2026:12:25:41 +0000] "GET /robots.txt HTTP/1.1" 301 1590 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.284
+203.0.113.24 - - [14/Dec/2026:08:13:51 +0000] "GET / HTTP/1.1" 200 11992 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.053
+172.16.0.12 - - [14/Dec/2026:12:05:22 +0000] "GET /about HTTP/1.1" 502 468 "-" "PostmanRuntime/7.43.0" 0.169
+203.0.113.24 - - [14/Dec/2026:10:07:14 +0000] "GET /robots.txt HTTP/1.1" 403 1380 "-" "PostmanRuntime/7.43.0" 0.165
+192.168.1.10 - - [14/Dec/2026:13:54:19 +0000] "POST /login HTTP/1.1" 500 2338 "-" "PostmanRuntime/7.43.0" 0.027
+192.168.1.15 - - [14/Dec/2026:09:02:21 +0000] "GET /api/search?q=python HTTP/1.1" 200 8345 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.156
+192.0.2.18 - - [14/Dec/2026:11:04:14 +0000] "POST /login HTTP/1.1" 302 11314 "-" "PostmanRuntime/7.43.0" 0.095
+203.0.113.99 - - [14/Dec/2026:15:36:48 +0000] "GET /login HTTP/1.1" 301 3693 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.270
+192.168.1.15 - - [14/Dec/2026:09:17:08 +0000] "GET /index.html HTTP/1.1" 200 7001 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.054
+172.16.0.12 - - [14/Dec/2026:08:22:13 +0000] "POST /login HTTP/1.1" 403 2385 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.222
+172.16.1.20 - - [14/Dec/2026:08:03:28 +0000] "GET /images/logo.png HTTP/1.1" 200 318 "-" "PostmanRuntime/7.43.0" 0.068
+172.16.1.20 - - [14/Dec/2026:14:18:44 +0000] "GET /products HTTP/1.1" 302 7998 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.155
+203.0.113.99 - - [14/Dec/2026:10:10:39 +0000] "GET /images/logo.png HTTP/1.1" 302 3059 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.130
+203.0.113.5 - - [14/Dec/2026:08:48:04 +0000] "GET /images/logo.png HTTP/1.1" 403 10475 "-" "curl/8.5.0" 0.210
+192.168.1.10 - - [14/Dec/2026:09:44:48 +0000] "GET /about HTTP/1.1" 200 2125 "-" "PostmanRuntime/7.43.0" 0.364
+203.0.113.99 - - [14/Dec/2026:15:00:42 +0000] "POST /login HTTP/1.1" 400 10463 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.150
+192.168.1.15 - - [14/Dec/2026:14:14:14 +0000] "GET /missing-page HTTP/1.1" 200 7972 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.110
+192.168.1.10 - - [14/Dec/2026:10:35:40 +0000] "POST /checkout HTTP/1.1" 301 3633 "-" "curl/8.5.0" 0.097
+192.168.1.10 - - [14/Dec/2026:08:28:38 +0000] "GET /index.html HTTP/1.1" 500 9004 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.108
+203.0.113.5 - - [14/Dec/2026:13:16:37 +0000] "GET /images/logo.png HTTP/1.1" 403 5540 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.071
+198.51.100.7 - - [14/Dec/2026:10:58:06 +0000] "GET /missing-page HTTP/1.1" 200 3931 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.250
+192.168.1.15 - - [14/Dec/2026:12:24:33 +0000] "GET /images/logo.png HTTP/1.1" 403 1090 "-" "PostmanRuntime/7.43.0" 0.207
+172.16.0.12 - - [14/Dec/2026:11:23:58 +0000] "GET /login HTTP/1.1" 302 2434 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.103
+203.0.113.81 - - [14/Dec/2026:09:09:28 +0000] "POST /login HTTP/1.1" 301 725 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.147
+192.168.1.15 - - [14/Dec/2026:12:10:26 +0000] "GET /api/search?q=python HTTP/1.1" 400 7052 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.056
+192.0.2.44 - - [14/Dec/2026:15:13:56 +0000] "GET /login HTTP/1.1" 502 10652 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.141
+192.168.1.15 - - [14/Dec/2026:12:27:10 +0000] "POST /api/orders HTTP/1.1" 401 3746 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.240
+192.168.1.10 - - [14/Dec/2026:14:42:03 +0000] "GET /robots.txt HTTP/1.1" 302 4241 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.060
+172.16.1.20 - - [14/Dec/2026:09:21:21 +0000] "POST /logout HTTP/1.1" 403 9599 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.283
+192.168.1.10 - - [14/Dec/2026:14:59:45 +0000] "GET /images/logo.png HTTP/1.1" 500 8461 "-" "curl/8.5.0" 0.028
+192.0.2.18 - - [14/Dec/2026:15:28:32 +0000] "GET /missing-page HTTP/1.1" 500 1805 "-" "PostmanRuntime/7.43.0" 0.102
+192.0.2.18 - - [14/Dec/2026:14:39:39 +0000] "GET / HTTP/1.1" 500 6862 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.050
+192.168.1.10 - - [14/Dec/2026:10:46:28 +0000] "GET /images/logo.png HTTP/1.1" 404 2850 "-" "PostmanRuntime/7.43.0" 0.790
+192.168.1.10 - - [14/Dec/2026:15:01:31 +0000] "GET /images/logo.png HTTP/1.1" 400 2471 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.263
+198.51.100.100 - - [14/Dec/2026:13:45:55 +0000] "GET /images/logo.png HTTP/1.1" 500 222 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.249
+203.0.113.81 - - [14/Dec/2026:10:27:20 +0000] "POST /api/orders HTTP/1.1" 502 11636 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.422
+192.0.2.18 - - [14/Dec/2026:13:38:51 +0000] "POST /checkout HTTP/1.1" 200 5700 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.156
+172.16.1.20 - - [14/Dec/2026:11:29:08 +0000] "GET / HTTP/1.1" 200 6189 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.105
+203.0.113.24 - - [14/Dec/2026:14:24:57 +0000] "POST /checkout HTTP/1.1" 401 1297 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.160
+198.51.100.42 - - [14/Dec/2026:09:02:01 +0000] "POST /login HTTP/1.1" 401 10833 "-" "PostmanRuntime/7.43.0" 0.068
+10.10.0.3 - - [14/Dec/2026:14:51:19 +0000] "GET /robots.txt HTTP/1.1" 200 3893 "-" "PostmanRuntime/7.43.0" 0.010
+198.51.100.100 - - [14/Dec/2026:08:29:44 +0000] "POST /api/orders HTTP/1.1" 200 1238 "-" "PostmanRuntime/7.43.0" 0.081
+203.0.113.99 - - [14/Dec/2026:12:16:46 +0000] "GET /api/search?q=python HTTP/1.1" 200 11829 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.142
+172.16.0.12 - - [14/Dec/2026:15:16:51 +0000] "GET /admin HTTP/1.1" 301 11231 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.299
+10.0.0.5 - - [14/Dec/2026:10:37:29 +0000] "POST /logout HTTP/1.1" 200 1460 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.053
+172.16.0.12 - - [14/Dec/2026:12:44:21 +0000] "GET /login HTTP/1.1" 200 10477 "-" "PostmanRuntime/7.43.0" 0.036
+172.16.1.20 - - [14/Dec/2026:11:09:20 +0000] "GET /login HTTP/1.1" 400 7083 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.089
+198.51.100.7 - - [14/Dec/2026:15:56:06 +0000] "GET /index.html HTTP/1.1" 200 4006 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.288
+10.0.0.5 - - [14/Dec/2026:13:58:07 +0000] "GET /admin HTTP/1.1" 301 10784 "-" "PostmanRuntime/7.43.0" 0.238
+10.10.0.3 - - [14/Dec/2026:12:10:07 +0000] "GET /about HTTP/1.1" 400 5182 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.275
+203.0.113.24 - - [14/Dec/2026:10:03:51 +0000] "GET /missing-page HTTP/1.1" 200 8133 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.087
+203.0.113.24 - - [14/Dec/2026:12:08:59 +0000] "GET /api/users HTTP/1.1" 200 2925 "-" "PostmanRuntime/7.43.0" 0.135
+203.0.113.81 - - [14/Dec/2026:15:38:23 +0000] "GET /login HTTP/1.1" 200 11801 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.245
+203.0.113.24 - - [14/Dec/2026:08:22:28 +0000] "POST /login HTTP/1.1" 200 5387 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.133
+203.0.113.24 - - [14/Dec/2026:14:26:11 +0000] "POST /login HTTP/1.1" 401 768 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.046
+203.0.113.99 - - [14/Dec/2026:08:13:36 +0000] "GET /products HTTP/1.1" 200 6828 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.126
+172.16.0.12 - - [14/Dec/2026:14:51:52 +0000] "POST /logout HTTP/1.1" 200 9599 "-" "curl/8.5.0" 0.347
+198.51.100.42 - - [14/Dec/2026:14:39:34 +0000] "GET /robots.txt HTTP/1.1" 200 8047 "-" "curl/8.5.0" 0.123
+192.0.2.44 - - [14/Dec/2026:12:03:33 +0000] "GET /api/search?q=python HTTP/1.1" 200 6055 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.177
+192.0.2.18 - - [14/Dec/2026:10:31:47 +0000] "POST /logout HTTP/1.1" 502 3406 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.088
+203.0.113.99 - - [14/Dec/2026:12:27:51 +0000] "POST /api/orders HTTP/1.1" 200 5406 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.148
+172.16.1.20 - - [14/Dec/2026:11:37:07 +0000] "POST /checkout HTTP/1.1" 301 2623 "-" "curl/8.5.0" 0.186
+198.51.100.42 - - [14/Dec/2026:11:08:22 +0000] "GET / HTTP/1.1" 200 5956 "-" "PostmanRuntime/7.43.0" 0.069
+192.168.1.15 - - [14/Dec/2026:12:02:36 +0000] "POST /login HTTP/1.1" 500 7009 "-" "curl/8.5.0" 0.199
+203.0.113.5 - - [14/Dec/2026:09:16:13 +0000] "POST /logout HTTP/1.1" 302 9820 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.130
+172.16.0.12 - - [14/Dec/2026:11:03:10 +0000] "GET /api/search?q=python HTTP/1.1" 401 1283 "-" "curl/8.5.0" 0.473
+192.168.1.15 - - [14/Dec/2026:13:48:52 +0000] "GET / HTTP/1.1" 302 4678 "-" "PostmanRuntime/7.43.0" 0.085
+192.0.2.18 - - [14/Dec/2026:09:48:49 +0000] "POST /logout HTTP/1.1" 200 3247 "-" "curl/8.5.0" 0.211
+192.168.1.10 - - [14/Dec/2026:15:35:47 +0000] "GET /api/search?q=python HTTP/1.1" 200 9788 "-" "curl/8.5.0" 0.060
+198.51.100.7 - - [14/Dec/2026:08:01:20 +0000] "GET / HTTP/1.1" 502 2723 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.264
+10.0.0.5 - - [14/Dec/2026:14:15:39 +0000] "GET /login HTTP/1.1" 400 10764 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.074
+172.16.0.12 - - [14/Dec/2026:14:47:10 +0000] "GET /index.html HTTP/1.1" 403 6127 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.143
+198.51.100.100 - - [14/Dec/2026:14:19:09 +0000] "POST /checkout HTTP/1.1" 400 2159 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.058
+10.10.0.3 - - [14/Dec/2026:13:17:39 +0000] "GET /products HTTP/1.1" 200 1158 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.045
+198.51.100.42 - - [14/Dec/2026:10:28:54 +0000] "GET /login HTTP/1.1" 200 6117 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.032
+192.168.1.10 - - [14/Dec/2026:12:49:14 +0000] "GET /products HTTP/1.1" 200 10668 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.380
+192.0.2.18 - - [14/Dec/2026:14:51:02 +0000] "GET /index.html HTTP/1.1" 403 2938 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.177
+203.0.113.81 - - [14/Dec/2026:14:15:55 +0000] "POST /checkout HTTP/1.1" 500 6139 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.030
+192.168.1.10 - - [14/Dec/2026:10:33:41 +0000] "GET /login HTTP/1.1" 401 6311 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.212
+192.168.1.15 - - [14/Dec/2026:12:34:54 +0000] "POST /login HTTP/1.1" 200 3822 "-" "PostmanRuntime/7.43.0" 0.144
+10.10.0.3 - - [14/Dec/2026:13:00:58 +0000] "GET /about HTTP/1.1" 500 11705 "-" "curl/8.5.0" 0.165
+172.16.1.20 - - [14/Dec/2026:15:27:11 +0000] "GET /index.html HTTP/1.1" 200 2350 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.338
+203.0.113.5 - - [14/Dec/2026:15:26:12 +0000] "GET /api/users HTTP/1.1" 200 7440 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.419
+203.0.113.24 - - [14/Dec/2026:08:15:42 +0000] "GET /robots.txt HTTP/1.1" 200 2143 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.059
+198.51.100.7 - - [14/Dec/2026:11:52:00 +0000] "GET /login HTTP/1.1" 200 11518 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.166
+192.0.2.18 - - [14/Dec/2026:11:55:31 +0000] "GET /images/logo.png HTTP/1.1" 502 896 "-" "curl/8.5.0" 0.190
+192.168.1.15 - - [14/Dec/2026:08:23:38 +0000] "POST /logout HTTP/1.1" 200 1285 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.155
+203.0.113.24 - - [14/Dec/2026:08:15:58 +0000] "POST /checkout HTTP/1.1" 301 1687 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.054
+203.0.113.24 - - [14/Dec/2026:15:06:25 +0000] "GET /api/search?q=python HTTP/1.1" 401 10242 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.049
+10.10.0.3 - - [14/Dec/2026:08:07:38 +0000] "GET /admin HTTP/1.1" 502 8864 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.069
+203.0.113.24 - - [14/Dec/2026:12:53:20 +0000] "POST /logout HTTP/1.1" 502 270 "-" "curl/8.5.0" 0.050
+198.51.100.42 - - [14/Dec/2026:09:41:06 +0000] "GET /robots.txt HTTP/1.1" 403 7403 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.145
+10.0.0.5 - - [14/Dec/2026:12:40:50 +0000] "POST /api/orders HTTP/1.1" 200 3928 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.065
+192.168.1.15 - - [14/Dec/2026:12:43:50 +0000] "GET /images/logo.png HTTP/1.1" 200 2426 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.110
+203.0.113.99 - - [14/Dec/2026:08:44:55 +0000] "GET /robots.txt HTTP/1.1" 200 5575 "-" "curl/8.5.0" 0.109
+192.0.2.44 - - [14/Dec/2026:14:15:13 +0000] "GET /robots.txt HTTP/1.1" 200 7473 "-" "curl/8.5.0" 0.059
+198.51.100.7 - - [14/Dec/2026:15:39:19 +0000] "GET /api/search?q=python HTTP/1.1" 200 7993 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.287
+198.51.100.100 - - [14/Dec/2026:08:57:26 +0000] "GET /images/logo.png HTTP/1.1" 404 6694 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.086
+192.168.1.15 - - [14/Dec/2026:11:38:47 +0000] "GET /login HTTP/1.1" 302 11587 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.127
+192.168.1.15 - - [14/Dec/2026:11:04:56 +0000] "GET /api/users HTTP/1.1" 200 3481 "-" "PostmanRuntime/7.43.0" 0.170
+192.0.2.44 - - [14/Dec/2026:15:11:10 +0000] "GET /products HTTP/1.1" 502 10748 "-" "PostmanRuntime/7.43.0" 0.285
+10.0.0.5 - - [14/Dec/2026:10:32:18 +0000] "GET /images/logo.png HTTP/1.1" 401 2614 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.167
+172.16.0.12 - - [14/Dec/2026:13:43:10 +0000] "GET /images/logo.png HTTP/1.1" 200 2405 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.273
+203.0.113.24 - - [14/Dec/2026:14:10:56 +0000] "POST /api/orders HTTP/1.1" 403 5556 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.031
+192.0.2.18 - - [14/Dec/2026:14:50:28 +0000] "GET /index.html HTTP/1.1" 404 8718 "-" "curl/8.5.0" 2.106
+172.16.0.12 - - [14/Dec/2026:12:56:14 +0000] "GET /about HTTP/1.1" 200 5829 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.279
+192.0.2.18 - - [14/Dec/2026:09:05:03 +0000] "GET / HTTP/1.1" 302 6485 "-" "curl/8.5.0" 0.070
+172.16.0.12 - - [14/Dec/2026:09:36:35 +0000] "GET / HTTP/1.1" 200 9320 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.299
+172.16.0.12 - - [14/Dec/2026:10:50:38 +0000] "POST /api/orders HTTP/1.1" 200 11926 "-" "PostmanRuntime/7.43.0" 0.058
+198.51.100.100 - - [14/Dec/2026:13:02:26 +0000] "GET /images/logo.png HTTP/1.1" 404 11429 "-" "PostmanRuntime/7.43.0" 0.123
+10.10.0.3 - - [14/Dec/2026:08:30:26 +0000] "GET /login HTTP/1.1" 401 6612 "-" "curl/8.5.0" 0.050
+192.0.2.44 - - [14/Dec/2026:14:58:35 +0000] "POST /checkout HTTP/1.1" 301 4860 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.086
+203.0.113.24 - - [14/Dec/2026:11:10:31 +0000] "GET /api/search?q=python HTTP/1.1" 301 9767 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.087
+198.51.100.42 - - [14/Dec/2026:08:30:49 +0000] "POST /api/orders HTTP/1.1" 301 11033 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.070
+192.0.2.44 - - [14/Dec/2026:08:35:46 +0000] "GET /index.html HTTP/1.1" 500 5195 "-" "PostmanRuntime/7.43.0" 0.059
+198.51.100.42 - - [14/Dec/2026:13:59:13 +0000] "GET / HTTP/1.1" 400 7121 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.286
+192.168.1.10 - - [14/Dec/2026:13:21:07 +0000] "GET /robots.txt HTTP/1.1" 400 564 "-" "curl/8.5.0" 0.323
+198.51.100.42 - - [14/Dec/2026:15:21:27 +0000] "GET /admin HTTP/1.1" 200 8201 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.020
+172.16.0.12 - - [14/Dec/2026:14:57:44 +0000] "GET /about HTTP/1.1" 502 11134 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.063
+10.0.0.5 - - [14/Dec/2026:13:47:02 +0000] "POST /login HTTP/1.1" 400 1434 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.303
+203.0.113.81 - - [14/Dec/2026:13:13:13 +0000] "GET / HTTP/1.1" 200 6786 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.337
+203.0.113.5 - - [14/Dec/2026:08:51:44 +0000] "GET /api/search?q=python HTTP/1.1" 403 9897 "-" "PostmanRuntime/7.43.0" 0.087
+172.16.0.12 - - [14/Dec/2026:11:09:40 +0000] "POST /api/orders HTTP/1.1" 200 1456 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.149
+10.0.0.5 - - [14/Dec/2026:10:51:07 +0000] "POST /checkout HTTP/1.1" 401 3478 "-" "PostmanRuntime/7.43.0" 0.095
+172.16.0.12 - - [14/Dec/2026:12:59:02 +0000] "POST /checkout HTTP/1.1" 502 3158 "-" "PostmanRuntime/7.43.0" 0.451
+10.10.0.3 - - [14/Dec/2026:12:32:37 +0000] "GET /login HTTP/1.1" 403 3689 "-" "curl/8.5.0" 0.388
+203.0.113.81 - - [14/Dec/2026:12:50:56 +0000] "POST /logout HTTP/1.1" 404 10266 "-" "curl/8.5.0" 0.052
+203.0.113.24 - - [14/Dec/2026:14:47:39 +0000] "POST /login HTTP/1.1" 200 11428 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.046
+198.51.100.100 - - [14/Dec/2026:10:25:46 +0000] "POST /login HTTP/1.1" 302 4902 "-" "PostmanRuntime/7.43.0" 0.145
+198.51.100.7 - - [14/Dec/2026:09:02:01 +0000] "POST /api/orders HTTP/1.1" 200 2656 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.063
+172.16.0.12 - - [14/Dec/2026:11:58:11 +0000] "GET /images/logo.png HTTP/1.1" 401 7114 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.137
+203.0.113.81 - - [14/Dec/2026:10:21:07 +0000] "GET /login HTTP/1.1" 200 4751 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.144
+203.0.113.5 - - [14/Dec/2026:08:10:52 +0000] "GET /images/logo.png HTTP/1.1" 502 1106 "-" "curl/8.5.0" 0.317
+172.16.1.20 - - [14/Dec/2026:13:59:02 +0000] "GET /api/users HTTP/1.1" 404 1679 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.046
+198.51.100.7 - - [14/Dec/2026:14:41:07 +0000] "GET /index.html HTTP/1.1" 403 8396 "-" "PostmanRuntime/7.43.0" 0.384
+192.0.2.18 - - [14/Dec/2026:10:17:31 +0000] "POST /logout HTTP/1.1" 401 8333 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.222
+192.0.2.18 - - [14/Dec/2026:10:59:50 +0000] "GET /missing-page HTTP/1.1" 301 9773 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.593
+172.16.1.20 - - [14/Dec/2026:09:18:47 +0000] "POST /api/orders HTTP/1.1" 200 1950 "-" "PostmanRuntime/7.43.0" 0.099
+192.168.1.10 - - [14/Dec/2026:11:24:38 +0000] "GET /images/logo.png HTTP/1.1" 401 11662 "-" "curl/8.5.0" 0.273
+172.16.0.12 - - [14/Dec/2026:10:31:40 +0000] "POST /checkout HTTP/1.1" 200 2574 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.057
+192.168.1.10 - - [14/Dec/2026:08:19:00 +0000] "POST /checkout HTTP/1.1" 403 11049 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0" 0.064
+172.16.1.20 - - [14/Dec/2026:09:06:39 +0000] "GET /missing-page HTTP/1.1" 404 8963 "-" "curl/8.5.0" 0.020
+172.16.1.20 - - [14/Dec/2026:10:44:19 +0000] "POST /logout HTTP/1.1" 200 1678 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0) Safari/605.1.15" 0.015
+172.16.1.20 - - [14/Dec/2026:10:53:13 +0000] "GET /images/logo.png HTTP/1.1" 404 10758 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" 0.097
+10.10.0.3 - - [14/Dec/2026:12:17:16 +0000] "GET /missing-page HTTP/1.1" 400 6965 "-" "curl/8.5.0" 0.266
