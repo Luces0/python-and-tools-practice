@@ -1,21 +1,29 @@
 import re
+import sys
 from collections import Counter
+from pathlib import Path
 
 
 def average(data):
     if len(data) == 0:
-        return 0
+        return None
     return round(sum(data) / len(data), 3)
 
+def log_open():
+    try:
+        with open(Path(__file__).parent / "access.log", "r") as file:
+            return file.read()
+    except FileNotFoundError:
+        print('File access.log not found')
+        sys.exit(1)
 
-with open(r"C:\Projects\python-and-tools-practice\log-parser\access.log", "r") as file:
-    data = file.read()
+
+data = log_open()
 
 ip = re.findall(r"\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}", data)
-request_time = re.findall(r"\d+\.\d{3}", data)
+request_time = re.findall(r"\s\d+\.\d{3}", data)
 request_time = [float(num) for num in request_time]
-counts = Counter(ip)
-top_ten = counts.most_common(10)
+top_ten = Counter(ip).most_common(10)
 
 average_time = average(request_time)
 
