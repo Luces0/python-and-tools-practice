@@ -1,5 +1,6 @@
 import json
-
+import argparse
+from pathlib import Path
 
 def json_merge(*args):
     merged_json = {}
@@ -13,10 +14,37 @@ def open_json(path):
         return json.load(file)
 
 
-data = open_json(r"C:\Projects\python-and-tools-practice\json-merger\1.json")
-data2 = open_json(r"C:\Projects\python-and-tools-practice\json-merger\2.json")
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "files",
+        nargs="+",
+        type=Path,
+        help="Input JSON files"
+    )
 
-print(data, data2, json_merge(data), sep="\n")
+    parser.add_argument(
+        "-o",
+        "--output",
+        type=Path,
+        default=Path("merged.json"),
+        help="Output JSON file (default: merged.json)"
+    )
+    args = parser.parse_args()
 
-# with open('3.json', 'w') as f:
-#    json.dump(data3, f)
+    try:
+        data = [open_json(path) for path in args.files]
+
+        result = json_merge(*data)
+
+        with args.output.open("w", encoding="utf-8") as file:
+            json.dump(result, file, ensure_ascii=False, indent=4)
+
+    except FileNotFoundError as error:
+        parser.error(f"File not found: {error.filename}")
+    except json.JSONDecodeError as error:
+        parser.error(f"Invalid JSON: {error}")
+
+
+if __name__ == "__main__":
+    main()
