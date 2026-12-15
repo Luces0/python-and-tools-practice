@@ -12,6 +12,7 @@
 | [CSV Stats](./csv-stats/) | Анализ CSV-файлов: определение типов данных и расчёт статистики по столбцам (без Pandas) | Python, csv, argparse |
 | [JSON Merger](./json-merger/) | CLI-утилита для объединения нескольких JSON-файлов с разрешением конфликтов ключей, а так же с несколькими edge-case тестами | Python, json, argparse, pytest |
 | [Log Parser](./log-parser/) | Парсер лога nginx, считает топ-10 IP по запросам и средний response time. | Python, re, collections.Counter, pathlib |
+| [Web Scrapper](./web-scrapper/) | Скачивает заголовки 10 статей с сайта [Hacker News](https://news.ycombinator.com/), cохраняет их в CSV. | Python, Requests, BeautifulSoup |
 
 ## Technologies & Tools
 
