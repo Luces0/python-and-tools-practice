@@ -9,4 +9,6 @@ members = [
     "csv-stats",
     "greeting_CLI",
     "json-merger",
+    "log-parser",
+    "web-scrapper"
 ]
